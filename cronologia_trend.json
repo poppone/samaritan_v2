@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": 1791090287,
-    "data": "2026-10-04",
-    "titolo": "GTA 6: PEGI 18 shock reveals brutal content 😲",
-    "lingua": "en",
-    "slot": "21:00",
-    "uscita": 1791140400,
-    "formato": "short",
-    "estratto_script": "Did you just hear that GTA 6 is officially PEGI 18? That means decapitations, explicit sex",
-    "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 gameplay",
-    "fonte": "‘GTA 6’ Rated PEGI 18 For Decapitation, Sex Scenes And Cocaine (Forbes)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObzVaVndJNl9GcU9Jb3FON0EtZHl1UURrS0dnZHFqTVAyZFR4OG5kbTRiUDdKd0tQa0o3cXh5NWNGal9YVHZkWGtkVjB1ay00VUlpcm9CbjJrNHF3T3QtU2pVRmxNUlA2aWRKUEpQZ2F1bUNDT2tYYXdLel85aDhJb0loLWFPcjlfTWtpbkZyR2Z2bm4zM25ocmdMSHhYVnVmcy1VaWtkNHFvUHNPaVZ3?oc=5",
-    "video_id": null,
-    "veste": "ghiaccio"
-  },
-  {
     "timestamp": 1791093871,
     "data": "2026-10-04",
     "titolo": "GTA 6: la mappa è doppia? 🚗",
@@ -3878,5 +3861,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/2yW2-UIdzvk-JNIH7Hpnc4UCfJUtTZolrgq0MKLiYO.mp4",
     "didascalia_tiktok": "GTA 6: i numeri al lancio sono da record 📈\n\nScopri perché il lancio di GTA 6 ha infranto tutti i record. Ti è piaciuta la notizia? Commenta qui sotto!\n\nAltre notizie su davidedurazzi.it\n\n#grandtheftautovi #rumor #gamingita #perte"
+  },
+  {
+    "timestamp": 1796046979,
+    "data": "2026-11-30",
+    "titolo": "Geo Book: il nuovo free‑to‑play PS5 che ti regala 🎮",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1796065200,
+    "formato": "short",
+    "estratto_script": "Il nuovo gioco gratuito per PS5, Geo Book, sta facendo parlare di sé. È stato lanciato di ",
+    "stile": "SEAMLESS_LOOP_FACTS",
+    "gioco": "Geo Book",
+    "query_video": "geo book gameplay",
+    "fonte": "Geo Book: il nuovo gioco gratis per PS5 con Platino facile da ottenere (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWFMUEl5NUliQzJndlo3c3JPdUVDSTFUX2doSzN1YXZ4RUd2VFk0YzZXZWZlS0tBSGdKMHdScVNFcDdyZDhUMS1hNGx1UnBZOTRPRzY5S0E5emQ2RnVXczZ4enNmazVvNDVJN1Bhd3Z3MDkyX2wyQVRNeDJNRFp3djdfTXJNM2RyUWRVaTZZRllMOW9wVWotUA?oc=5",
+    "video_id": null
   }
 ]
