@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": 1791088993,
-    "data": "2026-10-04",
-    "titolo": "Halo Infinite: 15 Xbox releases explode today 🎮",
-    "lingua": "en",
-    "slot": "20:00",
-    "uscita": 1791136800,
-    "formato": "short",
-    "estratto_script": "15 new Xbox games launch today—yeah, you heard right. Over 15 titles hit the store, includ",
-    "stile": "MYTH_BUSTING_VIRAL",
-    "gioco": "Halo Infinite",
-    "query_video": "halo infinite gameplay",
-    "fonte": "15+ Games Are Out Today On Xbox, Including Two Particularly Big Releases (October 1) (Pure Xbox)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeEdyWVh5NC0zRVBEbE1Vc3FzV1JGc250SlhHcWl0UGhRRDktamxscVBlZDFtSnRmT1BvUHB4WHdTazVPOWRjR0tpaDFkYjNKNktXaWQ1NE55b3FDWW1GZmpsYXN4emdGOUtGUTN6cVIyZHBmMzBJTnhDVzE3eVp3SmNiTDZHZjA2bVY1REJ1S094bDQtTGJ1aWVlRWtHeG1RNURmd1psX2dyS1ItcW5sZEcyNkVVcTNhNlpSWHF4SQ?oc=5",
-    "video_id": null,
-    "veste": "notte"
-  },
-  {
     "timestamp": 1791090287,
     "data": "2026-10-04",
     "titolo": "GTA 6: PEGI 18 shock reveals brutal content 😲",
@@ -3875,5 +3858,21 @@
     "veste": "arena",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/u1tFtE15m9w-xGhzYd25oH7toa3LXbpvQxLpyg3cr5.mp4",
     "didascalia_tiktok": "Pokemon: Umbreon‑ex vale quanto? 🔥\n\nScopri il valore attuale della carta Umbreon‑ex e perché è così ambita. Ti aspettiamo nei commenti: la compreresti oggi?\n\nAltre notizie su davidedurazzi.it\n\n#pokemon #newsgaming #gamingita #perte"
+  },
+  {
+    "timestamp": 1796029449,
+    "data": "2026-11-30",
+    "titolo": "GTA 6: i numeri al lancio sono da record 📈",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796043600,
+    "formato": "short",
+    "estratto_script": "Davvero pensi che GTA 6 sia solo un altro gioco? I dati di lancio hanno battuto ogni recor",
+    "stile": "MYTH_BUSTING_VIRAL",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 launch trailer gameplay",
+    "fonte": "GTA 6: i numeri al lancio sono da record, ecco il confronto con GTA 5 e 4 (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjNTY1NVVnNGSHYxUy1YdWtqcm9CT3NURzlJR0hUQ3lsTDZlbFlPTHlEQ3NjZ0c1U0hnTG1oWW94WUtHMjFSMXVSYlVidElKRG53REt2Q2c1SjZHZmpUaEF1b1psZ1FsSjFJRV9yT0lxRkFHVjJIS0JuTWpBYUp3WC1ZS2xIdXRTX25RNVd5eV9BZw?oc=5",
+    "video_id": null
   }
 ]
