@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": 1791095019,
-    "data": "2026-10-04",
-    "titolo": "L’ex Rockstar Dan House prepara l’annuncio di nuovi",
-    "lingua": "it",
-    "slot": "18:00",
-    "uscita": 1791129600,
-    "formato": "short",
-    "estratto_script": "Un ex capo di Rockstar, Dan House, è sul punto di svelare nuove idee. Ma cosa c’è di nuovo",
-    "stile": "TIER_LIST_LAMPO",
-    "gioco": "",
-    "query_video": " gameplay",
-    "fonte": "L’ex Rockstar Dan House prepara l’annuncio di nuovi videogiochi (Console-Tribe)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3FtX3ZFZlRxNWRhcDI0OWlTR2hMNVlZNkpFa0R1Ry10YV9wa25Iei1FRlRFSElhSjBfZ2lvZ1FzcFFfWW83SFZkTnFfMlZrMWNWc2x2NHF6ZlpfMTNOS0IzSF9ZdnRJQXNYX1NRelphekhFckotMFJPZzQyemx1U2ptT000bHNjSVVPcHRTdE5tbU0talY3WF9YVWNtWEFMRmc?oc=5",
-    "video_id": null,
-    "veste": "pulito"
-  },
-  {
     "timestamp": 1791096214,
     "data": "2026-10-04",
     "titolo": "Fortnite: Black Clover Skins Revealed 🎮",
@@ -3884,5 +3867,21 @@
     "veste": "fuoco",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/4R6df92ma8M-3IPgboHG61yDnHgwsTeh3ii9DJ9KM2.mp4",
     "didascalia_tiktok": "GTA 6: la batteria del DualSense si scarica più veloce ⚡\n\nScopri perché GTA 6 consuma più energia dal DualSense rispetto ad altri giochi. Hai notato la batteria scarica più in fretta? Commenta la tua esperienza!\n\nAltre notizie su davidedurazzi.it\n\n#gta6 #easteregg #gamingita #perte"
+  },
+  {
+    "timestamp": 1796142775,
+    "data": "2026-12-01",
+    "titolo": "Super Mario All-Stars: nuove icone su Switch Online 🎮",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1796151600,
+    "formato": "short",
+    "estratto_script": "Nintendo sembra aver finito le novità, ma arrivano icone di Super Mario All-Stars e Mario ",
+    "stile": "DONT_DO_THIS",
+    "gioco": "Super Mario All-Stars",
+    "query_video": "super mario all-stars gameplay",
+    "fonte": "Nintendo Switch Online aggiunge nuove icone di Super Mario All-Stars e Mario Party 2 (nplayer.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFcteWtwbFUteGNSaUszU3dtQVJTV0d5NndtUlF4ZEQwVDlSd2w1WGNmRzJpdlNHWmxmMEdqakxLSEktVFU2M2pwQUItOHBxUWRvd0t0OVQ5a0J1VFBKaEtjZTlfeFRuRHRXS0tmbVJUZTBVR1RTSl9XMFFnQWoxN2IzaUF5NmRkeS01N1JQREZUdzFtMmFScHRxa2xaS2lHdjJHN2I4WUUwZVF0?oc=5",
+    "video_id": null
   }
 ]
