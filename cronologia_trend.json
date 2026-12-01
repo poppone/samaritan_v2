@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": 1791093871,
-    "data": "2026-10-04",
-    "titolo": "GTA 6: la mappa è doppia? 🚗",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791115200,
-    "formato": "short",
-    "estratto_script": "Pensavi che GTA 6 fosse solo una campagna? Scopri che la mappa sarà il doppio di Los Santo",
-    "stile": "EASTER_EGG_SECRET",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 gameplay",
-    "fonte": "GTA 6: giocare la campagna non sarà sufficiente se vorrete esplorare tutta la mappa (Everyeye.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTFhscllYdDluM2J3cFdqLTA0ZDgzSjhUdlFFWHRLQkJTbG1Ecy1lYXZYQTBBZzFYLXY4RWxGbnRyVndleDVtTWZkRU5LRnBhVjRraWVZcDVTa2JNNlJXN3JJMFJvbEg4ZHZrbjRJOXdVczlsSzJpbWxSSUVBQ094MTE3NTNPQ2pqMGNfUjk4cHFiY0RmWDVmQzFWeGhQTTBiX3llRmJpRmZUQQ?oc=5",
-    "video_id": null,
-    "veste": "fuoco"
-  },
-  {
     "timestamp": 1791095019,
     "data": "2026-10-04",
     "titolo": "L’ex Rockstar Dan House prepara l’annuncio di nuovi",
@@ -3881,5 +3864,21 @@
     "veste": "ghiaccio",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/9nrJg7NZbuE-DybzBfMPb1O1CmO1ZJKFcbMyKzdvR2.mp4",
     "didascalia_tiktok": "Geo Book: il nuovo free‑to‑play PS5 che ti regala 🎮\n\nIl nuovo Geo Book su PS5 ti regala il Platino senza spendere. Vuoi sapere come? Commenta la tua esperienza!\n\nAltre notizie su davidedurazzi.it\n\n#geobook #curiosita #gamingita #perte"
+  },
+  {
+    "timestamp": 1796115781,
+    "data": "2026-12-01",
+    "titolo": "GTA 6: la batteria del DualSense si scarica più veloce ⚡",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796130000,
+    "formato": "short",
+    "estratto_script": "Il tuo DualSense muore più in fretta di un razzo quando giochi a GTA 6. Il gioco sfrutta a",
+    "stile": "EASTER_EGG_SECRET",
+    "gioco": "GTA 6",
+    "query_video": "gta 6 gameplay",
+    "fonte": "GTA 6 scarica la batteria del DualSense di PS5 più velocemente rispetto ad altri giochi? (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUpONVdGSUFpdmRRSDdwck10bHBiSEFhN2FLZ29FSGE2LWJUMGpnS0hvT0FaT2dnMHFRVUtkOXJURElYOEFicl9TWHZiY1JUalFYclhVS0FyVUNvVGF6SmY3UGM4eFNLaTF1dzNOYVdRYTBfTW41REtINFFibmI3enhIemhhcXRHOEg5SVJYX3g2c3h3anZGWS1RQ2VELWVQ?oc=5",
+    "video_id": null
   }
 ]
