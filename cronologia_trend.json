@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": 1791097472,
-    "data": "2026-10-04",
-    "titolo": "GTA 6: Rockstar Drops Four New Images 🚀",
-    "lingua": "en",
-    "slot": "21:00",
-    "uscita": 1791140400,
-    "formato": "short",
-    "estratto_script": "Rockstar just dropped four fresh GTA 6 images. They’re all about Lucia and Jason in everyd",
-    "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "Grand Theft Auto 6",
-    "query_video": "GTA 6 screenshots gameplay",
-    "fonte": "Rockstar Adds Four New GTA 6 Images to Its Promotional Push (Gamereactor UK)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuV1dOamM5SndaNlpfQXlWQVNEOVV6dmhIb3BaMzl4QWFSQlBUU3NYYk5ocXctZm1jcldMYTJpaFdGV3VKX2k3dVBuSVZaYl91V3pHM0JOaWc0XzZ3NjZya21Qa1RHNzVL?oc=5",
-    "video_id": null,
-    "veste": "notte"
-  },
-  {
     "timestamp": 1791108010,
     "data": "2026-10-04",
     "titolo": "Ken Kutaragi: la svolta dei videogiochi è solo un allarme ⚡",
@@ -3893,5 +3876,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/i_0FPEpoLh4-g5CDfuVLQRm2sVC68n9Qbbxhsx6CKj.mp4",
     "didascalia_tiktok": "Monster Hunter Wilds: la Switch 2 la fa volare 🚀\n\nScopri se la Switch 2 è davvero pronta per affrontare 5000 mostri in Monster Hunter Wilds. Cosa ne pensi? Lascia il tuo commento!\n\nAltre notizie su davidedurazzi.it\n\n#monsterhunterwilds #tierlist #gamingita #perte"
+  },
+  {
+    "timestamp": 1796251483,
+    "data": "2026-12-02",
+    "titolo": "GTA 6: errore PS5? Scopri la verità 🚨",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796302800,
+    "formato": "short",
+    "estratto_script": "Un errore PS5 che sembra impossibile: CE-108255-1 blocca GTA 6? Il titolo ci fa chiedere s",
+    "stile": "MYTH_BUSTING_VIRAL",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 gameplay",
+    "fonte": "GTA 6 blocca la PS5 con l'errore CE-108255-1? Rockstar e Sony indagano (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc3B6WGZiZlZOYUh5VGtuZGxQRUxxQmlZMmlFdDdvMklad29XUTIyWTB1Y2I3VGkzbU1qQ2dHLTNjRmQzWTVGaVpGX3NpNFlwZ0tOdDRmRzl6a0Q3SG81OWJjNF92enN3MVVfc1pyNERCM3R4VHFYQk5TTFY3RFRJSjhTZVIzVV8ycXJsOVp0YzdOOWc0bDlYdnJtZUNyZnpuSDhONw?oc=5",
+    "video_id": null
   }
 ]
