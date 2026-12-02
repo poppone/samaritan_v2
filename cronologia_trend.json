@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": 1791096810,
-    "data": "2026-10-04",
-    "titolo": "GTA 6 userà il QSSR su PlayStation 5? 🔥",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791115200,
-    "formato": "short",
-    "estratto_script": "GTA 6 userà il QSSR su PlayStation 5? \nIl QSSR è la nuova tecnica di upscaling che promett",
-    "stile": "SEAMLESS_LOOP_FACTS",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 qssr ps5 gameplay",
-    "fonte": "GTA 6 userà il QSSR su PlayStation 5? Secondo Digital Foundry dovrebbe farlo (Everyeye.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcTcwWGE4dGxYYU5fdjV2eURPYk55WWRRb1I2d2U2WHM2U3dFeWhRcWp1WEE1VTk2M0Zsa3k5OVYtQUdKTlJpeHM2ZWp1M25MeHJWZ1ltcDJINTJfSnhZTk45NWR2ZDdBQnhVQXlQTl8zWkhpR1VSVHNuenNfVTFDY1YzSWV1ajBPdll0M0Z6cV9BeUQ1MmNmNzRtaVdRbklBSzIzVVcwTk5uU3BTa243TDBIQQ?oc=5",
-    "video_id": null,
-    "veste": "notte"
-  },
-  {
     "timestamp": 1791097472,
     "data": "2026-10-04",
     "titolo": "GTA 6: Rockstar Drops Four New Images 🚀",
@@ -3890,5 +3873,21 @@
     "veste": "arena",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/S7n2SIW6Ir4-QLnI1C0VeI2fE79uFmcU7v3E3HRHyI.mp4",
     "didascalia_tiktok": "GTA 6: quando sbloccano l'Ultimate Edition? 🚀\n\nScopri quando e come sbloccare i contenuti della Ultimate Edition di GTA 6. Qual è l'extra che ti aspetta di più?\n\nAltre notizie su davidedurazzi.it\n\n#grandtheftautovi #newsgaming #gamingita #perte"
+  },
+  {
+    "timestamp": 1796223821,
+    "data": "2026-12-02",
+    "titolo": "Monster Hunter Wilds: la Switch 2 la fa volare 🚀",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1796238000,
+    "formato": "short",
+    "estratto_script": "Monster Hunter Wilds arriva ora sulla nuova Switch 2, dopo il grande successo che ha regis",
+    "stile": "TIER_LIST_LAMPO",
+    "gioco": "Monster Hunter Wilds",
+    "query_video": "monster hunter wilds gameplay",
+    "fonte": "Monster Hunter Wilds - Recensione della versione Nintendo Switch 2 (Nerdmovieproductions)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzYxem51VDVIS1ZGR3p0b2wtN2NxTEw2ZVZKVjBYRE9QZXJ0UWY4ZHZCcVhPdFZvb25tY2R2Z1Y3bHlxVEZURnoxNmNOZWF5a1hPZi1GTm4tWGYtNjh5MDVWaTZ3OFNSSjdGVnVEWkdiczgtSHlMTnZ6TU1tTTlSRkg4dWdZcEZZc2c?oc=5",
+    "video_id": null
   }
 ]
