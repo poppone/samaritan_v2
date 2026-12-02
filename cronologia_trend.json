@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": 1791096214,
-    "data": "2026-10-04",
-    "titolo": "Fortnite: Black Clover Skins Revealed 🎮",
-    "lingua": "en",
-    "slot": "20:00",
-    "uscita": 1791136800,
-    "formato": "short",
-    "estratto_script": "Fortnite just announced Black Clover skins—yes, you heard that right. The release date is ",
-    "stile": "DOMANDA_AL_PUBBLICO",
-    "gioco": "Fortnite",
-    "query_video": "fortnite gameplay",
-    "fonte": "Fortnite Black Clover Skins Revealed: Release Date, Bundle Items & Pricing (VICE)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODU2UnJkNjA4MUFtMDRva1pEcDE3azhqX0NhNkZsSnl1cFR5dnpxVXEzU0J5N3VrbVVZX1NRZ1ZRLXFSSWZMcWN1SnI0NUhUTjkwRDVNR2hOYUhjcnZPbFdINDFZb3pKMFY3WENaY0ZWX1RRbUxsTmlaNXRYSGhxZ01zcEdvOFR4SmU0NG9Eek8?oc=5",
-    "video_id": null,
-    "veste": "arena"
-  },
-  {
     "timestamp": 1791096810,
     "data": "2026-10-04",
     "titolo": "GTA 6 userà il QSSR su PlayStation 5? 🔥",
@@ -3887,5 +3870,21 @@
     "veste": "pulito",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/vx0AfTPPawY-KVCVQ86LviJ1AliQ0bnBk9bXgCYnqN.mp4",
     "didascalia_tiktok": "Super Mario All-Stars: nuove icone su Switch Online 🎮\n\nNintendo Switch Online aggiunge icone per Super Mario All-Stars e Mario Party 2. Scopri perché è importante per i nostalgici. Ti è piaciuta la novità?\n\nAltre notizie su davidedurazzi.it\n\n#supermarioallstars #consigli #gamingita #perte"
+  },
+  {
+    "timestamp": 1796202194,
+    "data": "2026-12-02",
+    "titolo": "GTA 6: quando sbloccano l'Ultimate Edition? 🚀",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796216400,
+    "formato": "short",
+    "estratto_script": "Ti sei appena procurato la Ultimate Edition di GTA 6 e ti chiedi quando potrai accedere ai",
+    "stile": "VIRAL_HOOK_NEWS",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 gameplay",
+    "fonte": "GTA 6 Ultimate Edition: quando si sbloccano i contenuti esclusivi nel gioco? (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRzJFb2ZfbXMwQkhVU0hheUxnRUdJM3diSEIweWs2RlZFQWd2Si1jQnp0dVdSU0tRbFVCMGdFMDZ6OWQ0bnlEUnh2Ni1jRHQ4ZkdjYjlaX0RCN3o0VktEVUZWcGRyNkgwUUZENFRxOGpwbldnSjd2VXYyN2dtdjV5X3pOTFEzWUtyNV9xWUdPbzdpSFZjemFiV2x1ek9pYVZxbUpGbFVlWC1jM2FycFE?oc=5",
+    "video_id": null
   }
 ]
