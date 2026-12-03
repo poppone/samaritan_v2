@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-02",
+  "aggiornato": "2026-12-03",
   "dati_fino_al": "2026-11-30",
   "video": {
     "eRxsjDTNohA": {
@@ -19,7 +19,7 @@
       "subscribersGained": 1
     },
     "UafJILxAJjE": {
-      "views": 1903,
+      "views": 1901,
       "averageViewPercentage": 88.2,
       "averageViewDuration": 15,
       "likes": 39,
@@ -580,7 +580,7 @@
     },
     "Y-5bfjTIQ5E": {
       "views": 844,
-      "averageViewPercentage": 77.56,
+      "averageViewPercentage": 77.76,
       "averageViewDuration": 40,
       "likes": 8,
       "comments": 0,
@@ -971,7 +971,7 @@
       "subscribersGained": 0
     },
     "Gvr7rKP35ww": {
-      "views": 296,
+      "views": 295,
       "averageViewPercentage": 37.22,
       "averageViewDuration": 10,
       "likes": 6,
@@ -1467,7 +1467,7 @@
       "subscribersGained": 0
     },
     "jP7VC2A_JD0": {
-      "views": 75,
+      "views": 74,
       "averageViewPercentage": 32.08,
       "averageViewDuration": 63,
       "likes": 0,
@@ -1661,16 +1661,16 @@
       "views": 33
     },
     {
+      "termine": "sandalo meme",
+      "views": 30
+    },
+    {
       "termine": "il pokémon leggendario",
       "views": 29
     },
     {
       "termine": "mafia 3 ps5 upgrade",
       "views": 29
-    },
-    {
-      "termine": "sandalo meme",
-      "views": 28
     },
     {
       "termine": "pokemon rubin switch",
@@ -1708,11 +1708,11 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 108789
+      "views": 108783
     },
     {
       "sorgente": "YT_SEARCH",
-      "views": 10925
+      "views": 10920
     },
     {
       "sorgente": "SUBSCRIBER",
@@ -1724,7 +1724,7 @@
     },
     {
       "sorgente": "YT_CHANNEL",
-      "views": 766
+      "views": 728
     },
     {
       "sorgente": "EXT_URL",
