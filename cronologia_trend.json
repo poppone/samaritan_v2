@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791172986,
-    "data": "2026-10-05",
-    "titolo": "Minecraft Dungeons 2: la recensione che divide 😮",
-    "lingua": "it",
-    "slot": "",
-    "uscita": null,
-    "formato": "short",
-    "estratto_script": "Davvero l'azione di Minecraft Dungeons 2 ti sorprende? Il gioco è un open world più ampio.",
-    "stile": "TIER_LIST_LAMPO",
-    "gioco": "Minecraft Dungeons 2",
-    "query_video": "minecraft dungeons 2 gameplay",
-    "fonte": "Minecraft Dungeons 2 Recensione: il gameplay è rinnovato ma c'è qualche difetto di troppo (Everyeye.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWUFEd2Z0STBqejltRFUzWXNpMnNSaUpJaDdHbzhMX2ZUM0lpVDRwQ2Z6Qm05MGgwVE01RlNzVW5QT2ZKbGt6OG02N3VHVmhLeVpfMjBTSVJSRWNNdnhDb0gzeGktZkRGbzlfbDc1MkdJTUxMZjdMTnJWazFsd3M2M1NJMkJuaEx6dlRZaXFXYi1rWWZ4YkR1NFgtTDBMQzlSRnBsYVBfWEtfSnNwTTE3ZA?oc=5",
-    "video_id": "oF6C6PDqosI",
-    "voce": "Romario",
-    "veste": "ghiaccio"
-  },
-  {
     "timestamp": 1791183944,
     "data": "2026-10-05",
     "titolo": "Ghost of Yōtei: la nuova era su PS5 🎮",
@@ -3911,5 +3893,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/pe-2uou9Umw-wSkyq0zNgfAJJ3n5BfBVK4QQyJNSxm.mp4",
     "didascalia_tiktok": "GTA 6: il clona‑chiavi che fa impazzire tutti 🚗\n\nScopri il nuovo clona‑chiavi di GTA 6 e come rivoluziona i furti di auto. Che ne pensi di rubare senza sforzo?\n\nAltre notizie su davidedurazzi.it\n\n#grandtheftautovi #newsgaming #gamingita #perte"
+  },
+  {
+    "timestamp": 1796472727,
+    "data": "2026-12-05",
+    "titolo": "A Game About Digging A Hole Together: il nuovo free 🎮",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1796497200,
+    "formato": "short",
+    "estratto_script": "Davide, credi davvero che scavare sia noioso? È il nuovo titolo gratis su Xbox Game Pass, ",
+    "stile": "TIER_LIST_LAMPO",
+    "gioco": "A Game About Digging A Hole Together",
+    "query_video": "digging game gameplay",
+    "fonte": "Game Pass, il nuovo gioco gratis vi farà… scavare (SpazioGames)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZC1YS3NEQ2FkUV9MX0ZCZ1pCRzVrYTI1bHduRGUzV2NZblZCV0czdGlpN0gtOVRtSkYybjBWMTJLSGNsU0pVWkQ1eEs4V3haaXg5Y1FweG5fUlhSN0ZLdEYxcXI4WXR3bkVGUk5qTHFPWGl5UEdsSVRTby1uMFhiSzRmMVlmR2RmcmZwbFRB?oc=5",
+    "video_id": null
   }
 ]
