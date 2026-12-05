@@ -1,22 +1,5 @@
 [
   {
-    "timestamp": 1791120140,
-    "data": "2026-10-04",
-    "titolo": "Hellraiser: Revival: Game Pass? 🔥",
-    "lingua": "en",
-    "slot": "21:00",
-    "uscita": 1791140400,
-    "formato": "short",
-    "estratto_script": "What if a horror classic gets a Game Pass deal? Hellraiser: Revival drops a full FAQ. The ",
-    "stile": "DOMANDA_AL_PUBBLICO",
-    "gioco": "Hellraiser: Revival",
-    "query_video": "hellraiser revival gameplay",
-    "fonte": "Hellraiser: Revival Complete FAQ—Release Date & Times, Game Pass, Early Access & Platforms (insider-gaming.com)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZNWJBZzN6bDdSVTR3dWg3dDRVa3ljMHFNaVJCU3RpNXhaMjB4cDM5clBYV3pwcUtmWXVZUE8yY3E3V2IySVZNbEZpODhaOTZwM3pwbUNVWG9NQXNSRU9ldnZQZGU?oc=5",
-    "video_id": "aVqT_nqwfII",
-    "veste": "arena"
-  },
-  {
     "timestamp": 1791120699,
     "data": "2026-10-04",
     "titolo": "Fortnite: Black Clover skins revealed – release dates 🟣",
@@ -3905,5 +3888,21 @@
     "veste": "arena",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/zAO9UtVFXMI-7NSWjaHxiFMFYOWz4DJlz4NAYBeB5i.mp4",
     "didascalia_tiktok": "Iron Man: il primo trailer svela il futuro 🦾\n\nIl nuovo trailer di Iron Man svela dettagli scioccanti per il 2027. Che ne pensi di un'armatura così realistica?\n\nAltre notizie su davidedurazzi.it\n\n#ironman #easteregg #gamingita #perte"
+  },
+  {
+    "timestamp": 1796461415,
+    "data": "2026-12-05",
+    "titolo": "GTA 6: il clonatore di chiavi per rubare le auto di lusso 🚗",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796475600,
+    "formato": "short",
+    "estratto_script": "Non crederai a cosa può fare quel piccolo gadget. In GTA 6 esiste un clonatore di chiavi c",
+    "stile": "DONT_DO_THIS",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 key clone gameplay",
+    "fonte": "GTA 6: il clonatore di chiavi per rubare le auto di lusso, ecco come usarlo (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRlFsdzJrdjZPMGVGSEZjdFUyTEY5bXRnaDZ4ZEV3SHEtbE80NW9FeHFJb3NEdnNNX0RYWDVYc0lvM09qWnBPYkRJbzRIVFVrZnI0eVQwRzg0SFAwUk1VcjVzb25ORjFvanJEdWJSYWRWSV9uTk9ONXJYQTNKZVY0Rk8xSElPTXBEOHJYVkNHbkFWNjhETG1ueHFKUlI?oc=5",
+    "video_id": null
   }
 ]
