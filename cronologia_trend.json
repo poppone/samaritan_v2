@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791183944,
-    "data": "2026-10-05",
-    "titolo": "Ghost of Yōtei: la nuova era su PS5 🎮",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791201600,
-    "formato": "short",
-    "estratto_script": "7 minuti per capire perché Ghost of Yōtei spacca su PS5. La Complete Edition è ora su cons",
-    "stile": "EASTER_EGG_SECRET",
-    "gioco": "Ghost of Yōtei Complete Edition",
-    "query_video": "ghost of yōtei ps5 gameplay",
-    "fonte": "Ghost of Yōtei Complete Edition è ora disponibile su PS5 con Echoes of Sekigahara e Most Wanted (Justnerd.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRFNRMTlsdUNQc1M2RWhjcVZhaXM3emU1OHJxQlJFYWdKb01HSUZqXzYxRnNybGRuTmhhRlpWdk5qeHRyaXF4ZDBQVDhoUkpnTHFhZ1hJdnE1RXVZQ2dLTnpJUklvQWVwNTJjNWhOVlZkYm42czFDdVBwVXFrVUF0dVJDR1kwQTVKZFNOaG9RZFJiOHgxU3NYNnlKRVRORzRHZklMU3YwOTYtWUR1OFkwa3R0WXZZWFFSR29pYw?oc=5",
-    "video_id": "bIrvRFBEvcg",
-    "voce": "Brando VOx",
-    "veste": "fuoco"
-  },
-  {
     "timestamp": 1791196724,
     "data": "2026-10-05",
     "titolo": "GTA 6: Jason Duval vs. Link showdown 🎮",
@@ -3913,5 +3895,21 @@
     "veste": "ghiaccio",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/IOsauVF1mJk-4KdnNHFAbriYnFkNSzCKJBKDzuq0VT.mp4",
     "didascalia_tiktok": "A Game About Digging A Hole Together: il nuovo free 🎮\n\nScopri il nuovo free su Game Pass: un'avventura di scavo cooperativa. Ti piacciono i giochi di squadra? Commenta quale tesoro speri di trovare!\n\nAltre notizie su davidedurazzi.it\n\n#agameaboutdiggingaholetogether #tierlist #gamingita #perte"
+  },
+  {
+    "timestamp": 1796547225,
+    "data": "2026-12-06",
+    "titolo": "Cyberpunk 2077: la tua arma segreta è qui 🚀",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796562000,
+    "formato": "short",
+    "estratto_script": "500 anni di scienza si trasformano in un’arma invisibile. Un piccolo pulsante sul pulsante",
+    "stile": "SEAMLESS_LOOP_FACTS",
+    "gioco": "Cyberpunk 2077",
+    "query_video": "cyberpunk gameplay",
+    "fonte": "",
+    "fonte_url": "",
+    "video_id": null
   }
 ]
