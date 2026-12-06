@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791196724,
-    "data": "2026-10-05",
-    "titolo": "GTA 6: Jason Duval vs. Link showdown 🎮",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791216000,
-    "formato": "short",
-    "estratto_script": "SNL is pitting GTA 6’s Jason Duval against Zelda’s Link for November bragging rights. It’s",
-    "stile": "DONT_DO_THIS",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 gameplay",
-    "fonte": "SNL Pits GTA 6's Jason Duval Against Zelda's Link for November Bragging Rights (GTA BOOM)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ0Y0b2VNa05QR2hvM1ZZelI3eUpIbHdsdThIVmJrUlVCaTJVa1pjUXhVVXVZMGVWdFVudloxbTgzSEdwelE2M2hyZG1PYmJqczdSMlh2LWhPNWFnYUs2bE1Ebndibnh3V2RUNEhrQkpvUWVKc2tUYzlaUF9kMVBhMS1FYWVFbHVfcTl4eXZn?oc=5",
-    "video_id": "GDgk5-0BOS0",
-    "voce": "Alex",
-    "veste": "pulito"
-  },
-  {
     "timestamp": 1791202986,
     "data": "2026-10-05",
     "titolo": "EA FC 27: The Unexpected Chart Champion ⚽",
@@ -3915,5 +3897,21 @@
     "veste": "fuoco",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/1NnL03Z11Gc-Yzv2NHEY6a0LAXJdA0wSG2uDyrA08k.mp4",
     "didascalia_tiktok": "Cyberpunk 2077: la tua arma segreta è qui 🚀\n\nScopri il trucco per diventare invisibile in Cyberpunk 2077.\n\nAltre notizie su davidedurazzi.it\n\n#cyberpunk2077 #curiosita #gamingita #perte"
+  },
+  {
+    "timestamp": 1796558972,
+    "data": "2026-12-06",
+    "titolo": "GTA 6: quanto tempo per il platino? ⏱",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1796583600,
+    "formato": "short",
+    "estratto_script": "Circa 200 ore per conquistare il trofeo di platino in GTA 6 su PS5. Sì, è un impegno notev",
+    "stile": "MYTH_BUSTING_VIRAL",
+    "gioco": "GTA 6",
+    "query_video": "gta 6 platinum trophy gameplay",
+    "fonte": "GTA 6: quanto tempo serve per ottenere il Trofeo di Platino su PS5? (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdTRaTlFqYlU1Vk1sdk43OEJCUU5rRnlmQUpuYmRHUEJSMTlOd3RvMnEzcDZUZHBaZ0p5RUVxb09kUjRJRFJDTzhYMDdlS296eEVXY003QlhENDBfS0tVVFlqNWZlNXdvQmFONHFUc3RDekJPT1BxdHJTdWNQWnphWFpHU0Jib1pFdTVB?oc=5",
+    "video_id": null
   }
 ]
