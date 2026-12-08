@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791272279,
-    "data": "2026-10-06",
-    "titolo": "GTA 6: la ricetta segreta di Rockstar 🧩",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791288000,
-    "formato": "short",
-    "estratto_script": "0 minuti di pausa e Rockstar svela la sua ricetta vincente per GTA 6. Dal 2014 lavorano su",
-    "stile": "DOMANDA_AL_PUBBLICO",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 gameplay",
-    "fonte": "Come si sviluppa un kolossal come GTA 6? Rockstar svela la sua ricetta vincente (Everyeye.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcTZiMmExamxyLVVCem5WYUY1NTJTV3VoVGo4OS15QW5SWHNlVTZUR1lVMlVBYmFsN1A4dUNpZjVyRU1vNVF0YW11Nm9Fb1owUloxT3FMbWJuX1dZdHhPU0I5am5YMkRjUjIxdVJ3M3lYWlR5Q1VWVTk0dm83R2JFQVZLcDhVeW9vb29ESXdoekItSG5RN3RISjFYdUJWZEc1a2ZwTlpvbEtJbFgxcFE?oc=5",
-    "video_id": "0_xbkfbQYgw",
-    "voce": "Davide",
-    "veste": "ghiaccio"
-  },
-  {
     "timestamp": 1791282627,
     "data": "2026-10-06",
     "titolo": "Roblox: Eternal Towers of Hell challenge 🧩",
@@ -3921,5 +3903,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/JekoWfppVVE-b99inVyWrGlGkZxToTkyKwTDBmiP1D.mp4",
     "didascalia_tiktok": "GTA VI: tre idee sul futuro dei videogiochi 🤯\n\nScopri le tre proposte più folli per GTA VI, Zelda e Roblox. Qual è la tua preferita? Commenta qui sotto!\n\nAltre notizie su davidedurazzi.it\n\n#gtavi #consigli #gamingita #perte"
+  },
+  {
+    "timestamp": 1796720625,
+    "data": "2026-12-08",
+    "titolo": "Pokémon: Orizzonti Stagione 3 🌟",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796734800,
+    "formato": "short",
+    "estratto_script": "Nuovi episodi di Orizzonti Pokémon sono arrivati su Boing. La stagione 3, intitolata “Aria",
+    "stile": "EASTER_EGG_SECRET",
+    "gioco": "Pokémon",
+    "query_video": "pokemon tv series gameplay",
+    "fonte": "Nuovi episodi di Orizzonti Pokémon - Stagione 3: Aria di speranza su Boing (Pokemon.com)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0lIampSOXpUazRzSjdfY2Z1VjFRcExHTXpab2dfb2hNNTNvZEZYSG1QZFhtOUpwbGRmNU1saXNwSVFGYUh2TmlUWWFMZUl1dEFSR0MxVUZYLTdvQ3ZzclZUUnctNGJvdUQtYkI5eW1OR181RFdMN0FtN1VwUVlrb0NQc1F0LTdnSE5wb3FuYy1rR2JCUFJYdktvcV81LVJ0cWZjcTlJblA?oc=5",
+    "video_id": null
   }
 ]
