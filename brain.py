@@ -438,7 +438,11 @@ GIORNI_STESSA_STORIA = 4
 # confronto avviene prima del taglio (vedi recupera_trend_gaming_online).
 MAX_NOTIZIE_DA_CONFRONTARE = 15
 
-MIN_PAROLE_SCRIPT = 45
+# Dati del 08/12/2026 (performance.json, 200 Short): sotto i 25 secondi
+# visualizzazioni mediane 631 e 57% guardato; 25-30 s 489 e 46%; oltre i 35 s
+# sempre peggio. Davide: "le strategie per diventare virali cercatele da
+# soli": Short piu' corti, hook nei primi 2 secondi, niente intro.
+MIN_PAROLE_SCRIPT = 38
 
 # Tentativi di scrittura per ogni modello Groq: dispari lo schema vincolato,
 # pari il testo libero. Erano due: con due modelli, quattro tentativi in
@@ -446,7 +450,7 @@ MIN_PAROLE_SCRIPT = 45
 # i tentativi bruciati. Il modello piccolo scrive spesso script troppo corti,
 # quindi il tentativo in piu' conviene darlo a entrambi.
 TENTATIVI_PER_MODELLO = 3
-MAX_PAROLE_SCRIPT = 95
+MAX_PAROLE_SCRIPT = 75
 
 # Con cosa puo' finire uno script per essere considerato finito. Il tetto
 # di token copre anche il ragionamento del modello, quindi ogni tanto la
@@ -2332,7 +2336,7 @@ def _costruisci_system_prompt(formato, notizie, ultimi_titoli, hook_vincenti,
     return (
         f"Sei il Lead Social Media Manager di '{config.NOME_CANALE}', canale YouTube "
         f"{p.descrizione_canale}. Scrivi uno script per uno Short ad ALTISSIMA RETENTION "
-        "(24-30 secondi, quindi 55-85 parole).\n\n"
+        "(18-25 secondi, quindi 40-65 parole).\n\n"
         f"LINGUA DELL'OUTPUT: {_lingua()['nome']}. Titolo, script e "
         f"descrizione vanno scritti INTERAMENTE in {_lingua()['nome']}. "
         "Le regole qui sotto sono scritte in italiano perche' parlano a te, "
@@ -2349,7 +2353,8 @@ def _costruisci_system_prompt(formato, notizie, ultimi_titoli, hook_vincenti,
         f"{blocco_hook}\n"
         f"{blocco_tg}"
         "REGOLE TASSATIVE:\n"
-        "1. PRIMA FRASE = HOOK. Deve bloccare lo scroll in 3 secondi. "
+        "1. PRIMA FRASE = HOOK, massimo 8 parole: si deve capire nei primi 2 "
+        "secondi. Il fatto piu' forte va li', subito, senza introduzione. "
         "VIETATO iniziare con saluti ('Ciao', 'Raga', 'Benvenuti', 'Oggi vi parlo'). "
         "Attacca con un meccanismo forte, scegliendone uno diverso ogni volta: "
         "una contraddizione, un numero che stona, un'accusa diretta allo "
