@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791288461,
-    "data": "2026-10-06",
-    "titolo": "GTA 6: From Cops to the Everglades 🌴",
-    "lingua": "en",
-    "slot": "20:00",
-    "uscita": 1791309600,
-    "formato": "short",
-    "estratto_script": "Rockstar Games dove deep into Florida for GTA 6, starting with chats alongside real police",
-    "stile": "EASTER_EGG_SECRET",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": " gameplay",
-    "fonte": "Rockstar’s GTA 6 Research Went From Cops and Gang Members to the Everglades (Yahoo)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNWhia1BrZS15RGs3TGNXR3UwT3RkODJ5VmdhRDJvclNDQzJlOGhzdGlMY2IwYlFJZEs4ZEVSQ0VZZ09tMVZDX1FxVlAtX1Yxb05tRy1HTWtta1FvRGtudVRyTm5xZTBVTHBVUFNIWU0yUFdxbWF2SVBnRGJ3WkxuYXpUQW9pdHdGLXhtdy00VU5zZk9adFc5UnBsVQ?oc=5",
-    "video_id": "1xWLLwGABpk",
-    "voce": "Alex",
-    "veste": "pulito"
-  },
-  {
     "timestamp": 1791293172,
     "data": "2026-10-06",
     "titolo": "EA FC 27: Instant Pro Tips? ⚽",
@@ -3925,5 +3907,21 @@
     "veste": "fuoco",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/E03X8fUuvjY-QScKeLIvK9JS1Vxg5RD0b7MWEAr1Hg.mp4",
     "didascalia_tiktok": "GTA 6: 55 milioni di copie vendute! 🚀\n\nGTA 6 rompe tutti i record di vendite in sole due settimane. Hai già provato il caos di Los Santos 2.0? Diccelo nei commenti!\n\nAltre notizie su davidedurazzi.it\n\n#grandtheftautovi #tierlist #gamingita #perte"
+  },
+  {
+    "timestamp": 1796807048,
+    "data": "2026-12-09",
+    "titolo": "Elden Ring: prezzo imperdibile su PS5 🎮",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796821200,
+    "formato": "short",
+    "estratto_script": "Elden Ring per PS5 è ora disponibile a un prezzo davvero interessante su Amazon, un'occasi",
+    "stile": "VIRAL_HOOK_NEWS",
+    "gioco": "ELDEN RING",
+    "query_video": "elden ring ps5 gameplay",
+    "fonte": "Amazon: Elden Ring per PS5 costa adesso talmente poco che è da prendere a occhi chiusi (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcm1ZSFBXVzVYNG9tQnRDbzlXb2hmcV80Ym9NZVJVemh4YjBlNFdsdm80cDFPeUdBZV8wRE9hTFBiVkFGWTV4Z2JSNmhvTVpXRmdZeDYwbm1GTVlnTXJNb0NtRHZSVmhNNUR1V0JOUUkxTmtUZFM3YkIzd3dWV3pSTHlNbDBTUDgtaWdwbmF2RFRkQVU0MmJkMzFzc0JkN2h0VlR2bA?oc=5",
+    "video_id": null
   }
 ]
