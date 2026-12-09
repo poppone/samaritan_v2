@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791293172,
-    "data": "2026-10-06",
-    "titolo": "EA FC 27: Instant Pro Tips? ⚽",
-    "lingua": "en",
-    "slot": "21:00",
-    "uscita": 1791313200,
-    "formato": "short",
-    "estratto_script": "Think you’ve mastered EA FC 27? Think again. A few simple tweaks could instantly turn you ",
-    "stile": "DONT_DO_THIS",
-    "gioco": "EA FC 27",
-    "query_video": "EA FC 27 gameplay",
-    "fonte": "These EA FC 27 changes could instantly make you a better player (Red Bull)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NMERZN1h6YmFoaW9tTXh3WjhwNlliRFRkejlrWlF0SlZOQWVFMFEzY3BCdDBEUU5xQ1gwZ096bGM3S1dZOS03Yy1YeEtfQXI4TEE5Z1JRQVdnUVhyazJmSDVROA?oc=5",
-    "video_id": "_pA6gyZHr90",
-    "voce": "Alex",
-    "veste": "arena"
-  },
-  {
     "timestamp": 1791357413,
     "data": "2026-10-07",
     "titolo": "EA Sports FC 26: l'update Mondiali è gratis? ⚽",
@@ -3927,5 +3909,21 @@
     "veste": "pulito",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/4hEbtkD5lw8-Kxzxge7Dg1VePRUXwg7JBVTR8Nkint.mp4",
     "didascalia_tiktok": "Elden Ring: prezzo imperdibile su PS5 🎮\n\nScopri l'offerta imperdibile su Elden Ring per PS5. Che ne pensi di un prezzo così basso? Commenta sotto!\n\nAltre notizie su davidedurazzi.it\n\n#eldenring #newsgaming #gamingita #perte"
+  },
+  {
+    "timestamp": 1796828601,
+    "data": "2026-12-09",
+    "titolo": "GTA 6: l’Iraq vieta il gioco per contenuti violenti 🛑",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1796842800,
+    "formato": "short",
+    "estratto_script": "GTA 6 è stato bandito in Iraq, nonostante il suo successo globale. La commissione dice che",
+    "stile": "MYTH_BUSTING_VIRAL",
+    "gioco": "GTA 6",
+    "query_video": "gta 6 gameplay",
+    "fonte": "L'Iraq ha vietato di giocare a GTA 6 (HuffPost Italia)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMXJmbGZlclk1WkdfdlZvcDZGZ0Z4cEdDVG03VWc3MTdIWnRmMFI4ekt3WGx3SVotX1BHem5Nc01yV0lFUlY0WUpwejlKVlhfZ25YeXZqUGlObFFTVkZiajVKV0ZwOXFBbnBFenVia052Y19udFB5TjJPZ25ERk51eXZudFdlVHIwcVk1X1pWZTV3dnFBX3Q5Zm5GM1Y?oc=5",
+    "video_id": null
   }
 ]
