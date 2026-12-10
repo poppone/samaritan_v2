@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791368769,
-    "data": "2026-10-07",
-    "titolo": "GTA 6: PC release chaos 🤯",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791388800,
-    "formato": "short",
-    "estratto_script": "Rockstar apparently nailed the PC launch, at least on the surface. Wrong. A last‑minute co",
-    "stile": "DOMANDA_AL_PUBBLICO",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 pc gameplay",
-    "fonte": "GTA 6 PC availability update issued after last-minute 'confirmation' sparks chaos (GAMINGbible)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMTNqRVRIbjNKd0JnTmtJR2VvSWh2QmcxY0Z5a3MtTk1hWndqUWczdDhCOWp5ZW1kZXNFUFFEOUtub2JCTjYtalVfaTVPTnNPdlh3ZzIyV25YVzh4ZFFMUFZyZldwV1AxWllOU2xyTVYya1I0UWFxM2oxZDY1dEg2OUJLNA?oc=5",
-    "video_id": "YjtsHPFSbiM",
-    "voce": "Alex",
-    "veste": "ghiaccio"
-  },
-  {
     "timestamp": 1791374028,
     "data": "2026-10-07",
     "titolo": "Marvel Rivals: Season 10.5 Release Date Revealed 🎮",
@@ -3931,5 +3913,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/38N1I8LQJ-g-Wfq2S7n7QIkpCxInibu25qq3awtQOX.mp4",
     "didascalia_tiktok": "Clive Barker’s Hellraiser Revival: horror puro 🎃\n\nScopri il nuovo horror su PS5 e scegli il tuo percorso di terrore. Ti sentirai più coraggioso o ti nasconderai? Commenta la tua scelta!\n\nAltre notizie su davidedurazzi.it\n\n#clivebarkershellraiserrevival #gamingita #perte"
+  },
+  {
+    "timestamp": 1796915040,
+    "data": "2026-12-10",
+    "titolo": "GTA 6: il misterioso cervo leggendario 🦌",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1796929200,
+    "formato": "short",
+    "estratto_script": "Cervo leggendario in GTA 6? Nessuno ti avvisa. Un giocatore ha chiesto al dev di trovare i",
+    "stile": "EASTER_EGG_SECRET",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 gameplay",
+    "fonte": "GTA 6: dove trovare il raro cervo leggendario di Bret Vogel (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmRtM1cyMHhPcWZvRnpqZWx0eWFndUdaTDV6Vlg1Tmh0Q1lYWWNleXVfeU5fQnExdXdoSDZFTkVQYTlZSWZhcTAwS1d5NzZPVWx3M25ET3FnMWJVSmkyUzlXdDNOTHN6M19sU3RRWHk5N1Y4UGdLcnh5RzBtMXBjcW9UcHExQVhsWnlRNDBxVVpwZEFId2c?oc=5",
+    "video_id": null
   }
 ]
