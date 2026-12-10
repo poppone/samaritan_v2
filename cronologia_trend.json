@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791357413,
-    "data": "2026-10-07",
-    "titolo": "EA Sports FC 26: l'update Mondiali è gratis? ⚽",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791374400,
-    "formato": "short",
-    "estratto_script": "Scommetti che non ti aspettavi un aggiornamento gratuito per i Mondiali? EA Sports FC 26 s",
-    "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "EA Sports FC 26",
-    "query_video": "ea sports fc 26 gameplay",
-    "fonte": "EA Sports FC 26 Update Mondiali: quando esce, quali squadre e stadi ci sono, è gratis? (Everyeye.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTTJyZG05MzVhd0ZnMjNqNC16STBUbDBzTDRSSHdjbUdmRDFiUVEtNDhVUHhKQ1k4WlBmTWNhWGJGX1ZaSmxSVXVwbkowYlVmYkRIOGxtOXpqRkt3M25WbFBtaG9qdjBmd2tDZzBCRmJOQkhvQ1h5N2NwcmRGWDNuLWFMTnFCdmpIY3FWOU9yVzFpejNrUDRmb0FjZ3NHeWgzT2gyLXFaSUVSSlE?oc=5",
-    "video_id": "LopJWpt8m9c",
-    "voce": "Romario",
-    "veste": "notte"
-  },
-  {
     "timestamp": 1791368769,
     "data": "2026-10-07",
     "titolo": "GTA 6: PC release chaos 🤯",
@@ -3929,5 +3911,21 @@
     "veste": "arena",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/-ChtBZ5kzbg-M8AGVJa85F0stiCZWm3klIZ0zXTDMS.mp4",
     "didascalia_tiktok": "GTA 6: l’Iraq vieta il gioco per contenuti violenti 🛑\n\nL'Iraq ha vietato GTA 6: cosa c'è dietro? Scopri la verità e condividi la tua opinione nei commenti.\n\nAltre notizie su davidedurazzi.it\n\n#gta6 #rumor #gamingita #perte"
+  },
+  {
+    "timestamp": 1796893398,
+    "data": "2026-12-10",
+    "titolo": "Clive Barker’s Hellraiser Revival: horror puro 🎃",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1796907600,
+    "formato": "short",
+    "estratto_script": "Clive ti fa tremare con l'ambientazione più cupa su PS5. Il nuovo titolo porta l'universo ",
+    "stile": "DOMANDA_AL_PUBBLICO",
+    "gioco": "Clive Barker’s Hellraiser Revival",
+    "query_video": "hellraiser revival gameplay",
+    "fonte": "Clive Barker’s Hellraiser Revival – Recensione PS5 (Gamesource.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Ha2Q1bUxMd01RdFlzXzJxOFllMWxJeWNYSF8zRTM4ZEtFZDVRZnpLM2M3N0dnR2Fta0MtMEl5RXE3YmdLaU9YZ3g4aUFjVkxNRm01eWF5eTlxWEtMTENmTFAyRnpGandDLUQwazFFb05KX2J1aFFhei1RQQ?oc=5",
+    "video_id": null
   }
 ]
