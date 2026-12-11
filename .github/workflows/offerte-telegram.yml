@@ -23,5 +23,5 @@ jobs:
       - name: Pubblica l'offerta del giorno
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CANALE_OFFERTE: ${{ vars.TELEGRAM_CANALE_OFFERTE }}
+          TELEGRAM_CANALE_OFFERTE: ${{ vars.TELEGRAM_CANALE_OFFERTE || '@offerteautogaming' }}
         run: python offerte_telegram.py
