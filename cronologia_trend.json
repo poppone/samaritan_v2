@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791379970,
-    "data": "2026-10-07",
-    "titolo": "Grand Theft Auto VI: Free reward drops via Discord 🎮",
-    "lingua": "en",
-    "slot": "21:00",
-    "uscita": 1791399600,
-    "formato": "short",
-    "estratto_script": "Did Rockstar just tease a free GTA 6 reward for Discord fans? The first in‑game perk is sh",
-    "stile": "EASTER_EGG_SECRET",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 discord reward gameplay",
-    "fonte": "GTA 6's first free in-game reward surfaces as DLC up for grabs ahead of launch (GAMINGbible)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0NQb1RWeFh2WndKalUwWFFOOUtCa3dDbVdRSDRXUkY2Znk1a0hVR0NSLXdlcTVKQUdoZU4tVEdYZVhSZUp0QkZValhSMEhMUXNlYkk0aUZnSmJQLTlUR0s2cnhxUVl2NWY4XzgweEFwXzRoNVpLNUFiYm52NTJTdg?oc=5",
-    "video_id": "cjbUlNJOPSU",
-    "voce": "Alex",
-    "veste": "pulito"
-  },
-  {
     "timestamp": 1791444447,
     "data": "2026-10-08",
     "titolo": "GTA 5: gratis nel browser? 🚀",
@@ -3935,5 +3917,21 @@
     "veste": "fuoco",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/0do2JjGz3S4-kp8KsvowaEIanIc0qGf1FCbztMul9F.mp4",
     "didascalia_tiktok": "Minecraft: l'update invernale è qui ❄\n\nScopri le novità dell'update 26.4 di Minecraft: biomi innevati, texture e nuove sfide. Quale cambiamento ti entusiasma di più?\n\nAltre notizie su davidedurazzi.it\n\n#minecraft #consigli #gamingita #perte"
+  },
+  {
+    "timestamp": 1797001392,
+    "data": "2026-12-11",
+    "titolo": "GTA 6: Game of the Year 🏆",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1797015600,
+    "formato": "short",
+    "estratto_script": "Otto premi conquistati in una sola notte. GTA VI è stato incoronato Game of the Year. Il p",
+    "stile": "TIER_LIST_LAMPO",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 gameplay",
+    "fonte": "GTA 6 è il Gioco dell'Anno: trionfo ai Game Awards con otto premi (RaiNews)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaGRZaUo4MkF6NjN5QUVNZHhOblhTS3R3Mlg3NmNlS013cXRRZkdscFVsU2M4YTJEcGhma25ZMzNZQnRxZUhZX2MzR2U2U3hud0RKTHpVQjFXOXZXVkJIdnBUVHdUZzVRV1QzTVJldTAxMWxkX2x0ZXlHRTg2ckQ1aG1qRmw5QnFIOUxzaFEtVFdpVG5KRFVOekRvTkszRzdOX3psb1BZUGZ0aEgyUVBHZWh2OUZvRm5IVnNIaGdGOVdnSUZRbE5ua0V4endsZ1FIcWZ6UTJ5Skp4M2NUNEHSAeMBQVVfeXFMTUY3eml5RmdTbkFZQzN0X2FZa09JeVBYZWlmMFBMX1VrU1BUQ21seXZ1MDRwbzlhNnFpTUM1VTNNZ2diY2kwVGgxU1lUc2d3bmoya1BXaU5teWJaaUIwMjNObTJLX3BycUozQWVIWjJPN1hLNXBCWnM3N0FuTE12R3RPa29sRHpLNno4TFRoN0lEMHR2cU81ajZfcGJfaDJ4aFoxMGs0WUNVQlF1N2p1Q0xEMDRPNkVBNDFHd3paM252aVFod2tJajZlcWxidkxpLVRTdWxnZHlmQ2Z5NVd4ZVo5b0U?oc=5",
+    "video_id": null
   }
 ]
