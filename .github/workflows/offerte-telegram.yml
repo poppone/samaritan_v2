@@ -1,0 +1,27 @@
+name: Offerte su Telegram
+
+# Un'offerta al giorno (auto e gaming, link Amazon affiliato) sul canale
+# Telegram delle offerte. Verso le 18 italiane, quando si guarda il telefono.
+on:
+  schedule:
+    - cron: '41 16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offerta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests
+      - name: Pubblica l'offerta del giorno
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CANALE_OFFERTE: ${{ vars.TELEGRAM_CANALE_OFFERTE }}
+        run: python offerte_telegram.py
