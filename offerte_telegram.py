@@ -33,10 +33,16 @@ def voce_del_giorno(voci, oggi):
 
 
 def testo(voce):
-    url = f"https://www.amazon.it/s?k={quote_plus(voce['cerca'])}&tag={TAG_AMAZON}"
+    """Link Amazon col tag di Davide; oppure, se la voce ha 'url', il link
+    affiliato diretto del negozio ('dove' = nome del negozio)."""
+    if voce.get("url"):
+        url, dove = voce["url"], voce.get("dove") or "sul sito del negozio"
+    else:
+        url = f"https://www.amazon.it/s?k={quote_plus(voce['cerca'])}&tag={TAG_AMAZON}"
+        dove = "Amazon"
     return (f"🔥 <b>{voce['titolo']}</b>\n"
             f"{voce['perche']}\n\n"
-            f"👉 <a href=\"{url}\">Vedi i prezzi di oggi su Amazon</a>\n\n"
+            f"👉 <a href=\"{url}\">Vedi i prezzi di oggi su {dove}</a>\n\n"
             "<i>Link affiliato: se compri da qui ricevo una piccola "
             "commissione, a te non costa nulla.</i>")
 
