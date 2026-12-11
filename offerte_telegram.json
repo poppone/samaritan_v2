@@ -1,27 +1,140 @@
 [
-  {"titolo": "Dashcam per l'auto", "perche": "Ti salva in caso di incidente o di furbetti al parcheggio.", "cerca": "dashcam auto"},
-  {"titolo": "Compressore portatile per le gomme", "perche": "Controlli e gonfi le gomme a casa, senza cercare il benzinaio col compressore.", "cerca": "compressore portatile auto"},
-  {"titolo": "Avviatore per la batteria", "perche": "Con il freddo la batteria tradisce: questo ti fa ripartire da solo.", "cerca": "avviatore batteria auto portatile"},
-  {"titolo": "Catene e calze da neve", "perche": "Obbligatorie su tante strade fino al 15 aprile.", "cerca": "catene neve auto"},
-  {"titolo": "Adattatore CarPlay wireless", "perche": "Niente più cavo: il telefono si collega all'auto da solo.", "cerca": "adattatore carplay wireless"},
-  {"titolo": "Supporto telefono magnetico", "perche": "Navigatore sempre a vista senza toccare il telefono.", "cerca": "supporto telefono auto magnetico"},
-  {"titolo": "Kit pulizia interni auto", "perche": "Abitacolo come nuovo con 15 minuti nel weekend.", "cerca": "kit pulizia interni auto"},
-  {"titolo": "Aspirapolvere portatile per auto", "perche": "Briciole e sabbia via in un attimo, senza cercare l'autolavaggio.", "cerca": "aspirapolvere portatile auto"},
-  {"titolo": "Manometro pressione pneumatici", "perche": "Gomme alla pressione giusta = meno consumi.", "cerca": "manometro pressione pneumatici digitale"},
-  {"titolo": "Caricatore USB-C veloce da auto", "perche": "Telefono carico prima di arrivare.", "cerca": "caricatore auto usb c pd"},
-  {"titolo": "Cavo di ricarica tipo 2 per auto elettriche", "perche": "Per chi ha un'elettrica o una plug-in e non vuole dipendere dal cavo di serie.", "cerca": "cavo ricarica auto elettrica tipo 2"},
-  {"titolo": "Organizer per il bagagliaio", "perche": "Spesa e borse che non volano a ogni curva.", "cerca": "organizer bagagliaio auto"},
-  {"titolo": "Coprisedili impermeabili", "perche": "Per cani, bambini e giornate di pioggia.", "cerca": "coprisedili auto impermeabili"},
-  {"titolo": "Torcia e kit emergenza auto", "perche": "Quello che serve quando ti fermi di notte a bordo strada.", "cerca": "kit emergenza auto"},
-  {"titolo": "Cuffie da gaming", "perche": "Senti i passi prima degli altri.", "cerca": "cuffie gaming"},
-  {"titolo": "Controller PS5 DualSense", "perche": "Il secondo controller per giocare in due.", "cerca": "controller dualsense ps5"},
-  {"titolo": "Base di ricarica controller PS5", "perche": "Controller sempre carichi senza cavi sparsi.", "cerca": "base ricarica controller ps5"},
-  {"titolo": "SSD per PS5", "perche": "Più spazio per i giochi, senza cancellare niente.", "cerca": "ssd nvme ps5 dissipatore"},
-  {"titolo": "Volante da gaming", "perche": "Per sentire davvero le corse nei giochi di guida.", "cerca": "volante gaming ps5 pc"},
-  {"titolo": "Sedia da gaming", "perche": "Le maratone si fanno meglio con la schiena dritta.", "cerca": "sedia gaming ergonomica"},
-  {"titolo": "Mouse da gaming", "perche": "Mira più precisa nei giochi da PC.", "cerca": "mouse gaming"},
-  {"titolo": "Tastiera meccanica", "perche": "Più veloce e più comoda da usare tutti i giorni.", "cerca": "tastiera meccanica gaming"},
-  {"titolo": "Microfono per streaming", "perche": "Voce pulita in live e nei vocali.", "cerca": "microfono usb streaming"},
-  {"titolo": "Luce ad anello per video", "perche": "Video e dirette senza ombre in faccia.", "cerca": "luce ad anello video"},
-  {"titolo": "Carte regalo PlayStation", "perche": "Il regalo che non sbagli per chi gioca.", "cerca": "carta regalo playstation store"}
+  {
+    "titolo": "Dashcam per l'auto",
+    "perche": "Ti salva in caso di incidente o di furbetti al parcheggio.",
+    "cerca": "dashcam auto"
+  },
+  {
+    "titolo": "Compressore portatile per le gomme",
+    "perche": "Controlli e gonfi le gomme a casa, senza cercare il benzinaio col compressore.",
+    "cerca": "compressore portatile auto"
+  },
+  {
+    "titolo": "Avviatore per la batteria",
+    "perche": "Con il freddo la batteria tradisce: questo ti fa ripartire da solo.",
+    "cerca": "avviatore batteria auto portatile"
+  },
+  {
+    "titolo": "Catene e calze da neve",
+    "perche": "Obbligatorie su tante strade fino al 15 aprile.",
+    "cerca": "catene neve auto"
+  },
+  {
+    "titolo": "Adattatore CarPlay wireless",
+    "perche": "Niente più cavo: il telefono si collega all'auto da solo.",
+    "cerca": "adattatore carplay wireless"
+  },
+  {
+    "titolo": "Supporto telefono magnetico",
+    "perche": "Navigatore sempre a vista senza toccare il telefono.",
+    "cerca": "supporto telefono auto magnetico"
+  },
+  {
+    "titolo": "Kit pulizia interni auto",
+    "perche": "Abitacolo come nuovo con 15 minuti nel weekend.",
+    "cerca": "kit pulizia interni auto"
+  },
+  {
+    "titolo": "Aspirapolvere portatile per auto",
+    "perche": "Briciole e sabbia via in un attimo, senza cercare l'autolavaggio.",
+    "cerca": "aspirapolvere portatile auto"
+  },
+  {
+    "titolo": "Manometro pressione pneumatici",
+    "perche": "Gomme alla pressione giusta = meno consumi.",
+    "cerca": "manometro pressione pneumatici digitale"
+  },
+  {
+    "titolo": "Caricatore USB-C veloce da auto",
+    "perche": "Telefono carico prima di arrivare.",
+    "cerca": "caricatore auto usb c pd"
+  },
+  {
+    "titolo": "Cavo di ricarica tipo 2 per auto elettriche",
+    "perche": "Per chi ha un'elettrica o una plug-in e non vuole dipendere dal cavo di serie.",
+    "cerca": "cavo ricarica auto elettrica tipo 2"
+  },
+  {
+    "titolo": "Organizer per il bagagliaio",
+    "perche": "Spesa e borse che non volano a ogni curva.",
+    "cerca": "organizer bagagliaio auto"
+  },
+  {
+    "titolo": "Coprisedili impermeabili",
+    "perche": "Per cani, bambini e giornate di pioggia.",
+    "cerca": "coprisedili auto impermeabili"
+  },
+  {
+    "titolo": "Torcia e kit emergenza auto",
+    "perche": "Quello che serve quando ti fermi di notte a bordo strada.",
+    "cerca": "kit emergenza auto"
+  },
+  {
+    "titolo": "Cuffie da gaming",
+    "perche": "Senti i passi prima degli altri.",
+    "cerca": "cuffie gaming"
+  },
+  {
+    "titolo": "Controller PS5 DualSense",
+    "perche": "Il secondo controller per giocare in due.",
+    "cerca": "controller dualsense ps5"
+  },
+  {
+    "titolo": "Base di ricarica controller PS5",
+    "perche": "Controller sempre carichi senza cavi sparsi.",
+    "cerca": "base ricarica controller ps5"
+  },
+  {
+    "titolo": "SSD per PS5",
+    "perche": "Più spazio per i giochi, senza cancellare niente.",
+    "cerca": "ssd nvme ps5 dissipatore"
+  },
+  {
+    "titolo": "Volante da gaming",
+    "perche": "Per sentire davvero le corse nei giochi di guida.",
+    "cerca": "volante gaming ps5 pc"
+  },
+  {
+    "titolo": "Sedie da gaming Arccaptain",
+    "perche": "Le maratone si fanno meglio con la schiena dritta.",
+    "url": "https://arccaptain.pxf.io/KBQEQv",
+    "dove": "Arccaptain"
+  },
+  {
+    "titolo": "Mouse da gaming",
+    "perche": "Mira più precisa nei giochi da PC.",
+    "cerca": "mouse gaming"
+  },
+  {
+    "titolo": "Tastiera meccanica",
+    "perche": "Più veloce e più comoda da usare tutti i giorni.",
+    "cerca": "tastiera meccanica gaming"
+  },
+  {
+    "titolo": "Microfono per streaming",
+    "perche": "Voce pulita in live e nei vocali.",
+    "cerca": "microfono usb streaming"
+  },
+  {
+    "titolo": "Luce ad anello per video",
+    "perche": "Video e dirette senza ombre in faccia.",
+    "cerca": "luce ad anello video"
+  },
+  {
+    "titolo": "Carte regalo PlayStation",
+    "perche": "Il regalo che non sbagli per chi gioca.",
+    "cerca": "carta regalo playstation store"
+  },
+  {
+    "titolo": "Scrivanie da gaming Arccaptain",
+    "perche": "Piano largo per monitor, tastiera e microfono: la postazione da streamer.",
+    "url": "https://arccaptain.pxf.io/KBQEQv",
+    "dove": "Arccaptain"
+  },
+  {
+    "titolo": "Mouse, tastiere e cuffie Razer",
+    "perche": "Le periferiche da gaming che uso: precise, robuste e con sconti frequenti sul sito ufficiale.",
+    "url": "https://razer.a9yw.net/5kNrQL",
+    "dove": "Razer"
+  }
 ]
