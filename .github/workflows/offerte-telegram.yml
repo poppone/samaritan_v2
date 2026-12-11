@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '41 16 * * *'
   workflow_dispatch:
+  # Parte anche quando questo file cambia su main: cosi' la prima offerta
+  # esce appena la PR viene unita, senza aspettare la sera.
+  push:
+    branches: [main]
+    paths: ['.github/workflows/offerte-telegram.yml']
 
 permissions:
   contents: read
