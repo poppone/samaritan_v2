@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791456341,
-    "data": "2026-10-08",
-    "titolo": "Pokemon Ruby & Sapphire: Switch release is coming! 🚀",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791475200,
-    "formato": "short",
-    "estratto_script": "Imagine the excitement: the release date for Pokémon Ruby & Sapphire on Nintendo Switch ha",
-    "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "Pokemon Ruby & Sapphire",
-    "query_video": "pokemon ruby sapphire switch gameplay",
-    "fonte": "Pokemon Ruby & Sapphire Nintendo Switch release date 'revealed' - and it's imminent (Indy100 | News)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdGd4V2x1eG9iQ01JWjFxX2dPMzZ3alp0SlJVRkFJeGtmV243YUIzd3JnWTZSSVNXeWpjSmcwYmZUY01VQ1NLaTNrU2VZR2JDLUNybkU1V28yU1RNMGNHMjN4NVJxbXdXaUNRMGs5UVZSQmRzLWdaZUcwLVlsWGtCQnBENkppai1XSWhXZl9jeXlrWTZyUmRn?oc=5",
-    "video_id": "Pjfhvn5RNCY",
-    "voce": "Alex",
-    "veste": "notte"
-  },
-  {
     "timestamp": 1791461280,
     "data": "2026-10-08",
     "titolo": "GTA 6: New Trailer Sparks Wild Theories 🔥",
@@ -3939,5 +3921,21 @@
     "veste": "arena",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/pkYYVJyaKOo-whXxIJGhQiUOSR6PWWbMDsP9K29saX.mp4",
     "didascalia_tiktok": "EA Sports FC 26: l'update Mondiali è gratis? ⚽\n\nEA Sports FC 26 svela l'update gratuito per i Mondiali. Scopri se vale la pena giocare ora.\n\nAltre notizie su davidedurazzi.it\n\n#easportsfc26 #newsgaming #gamingita #perte"
+  },
+  {
+    "timestamp": 1797087783,
+    "data": "2026-12-12",
+    "titolo": "GTA 6: il GOTY divide i fan 🕹",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1797102000,
+    "formato": "short",
+    "estratto_script": "GTA 6 è stato proclamato Gioco dell'Anno ai TGA. La scelta ha acceso una discussione acces",
+    "stile": "SEAMLESS_LOOP_FACTS",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 gameplay",
+    "fonte": "[SONDAGGIO] Siete contenti del GOTY a GTA 6 ai TGA? (SpazioGames)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcVV3V2RuNzQ3Y0x3enFqUEdKX0hwNnNCYVdXOTVNcndTZTdSWGg0aldGU2RNeW1taEFwNGd6aXVmRTlGcVg4TnFsb0NicmxnSUFVb0EtaWl1QkFTYWFpTEZNSGFTUGFpSkQ4TXdzaXFxQVh6c1lTTU5mSGJqRjNkaVBnbHJFbXZUdDVzMVR0VEtac2dpaVc5SkhOZmlseUVreTFSSWY4b2FfMUdqQU5XQm81OTlZZw?oc=5",
+    "video_id": null
   }
 ]
