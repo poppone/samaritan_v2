@@ -105,6 +105,8 @@ LINK_GAMING = {
         "https://go.nordvpn.net/aff_c?offer_id=15&aff_id=159138&url_id=858",
         "Mouse, tastiere e cuffie da gaming Razer (link affiliato): "
         "https://razer.a9yw.net/c/8122182/642901/10229",
+        "Offerte auto e gaming ogni giorno, gratis su Telegram: "
+        "https://t.me/offerteautogaming",
     ],
     "en": [
         "Cheaper game keys on Instant Gaming (affiliate link): "
