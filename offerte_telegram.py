@@ -5,9 +5,15 @@ giorno) e la pubblica sul canale con il link Amazon col tag di Davide e la
 dicitura di link affiliato. Usa il bot di Samaritan (TELEGRAM_BOT_TOKEN),
 che deve essere amministratore del canale.
 
+Ogni offerta esce con una foto (13/12/2026: Davide, "escono senza foto"):
+la foto si cerca su Pexels con il campo 'foto' della voce (parole in
+inglese) e si manda con sendPhoto, il testo diventa la didascalia. Se Pexels
+non risponde o la foto non passa, l'offerta esce lo stesso come solo testo.
+
 Variabili:
   TELEGRAM_BOT_TOKEN       segreto, gia' usato da Samaritan
   TELEGRAM_CANALE_OFFERTE  variabile del repo: @nomecanale o id -100...
+  PEXELS_API_KEY           segreto, gia' usato da Samaritan per le clip
 Senza il canale non fa niente (cosi' il workflow non fallisce prima che
 Davide lo crei).
 
@@ -47,25 +53,68 @@ def testo(voce):
             "commissione, a te non costa nulla.</i>")
 
 
+def foto_pexels(voce, oggi, chiave, get=requests.get):
+    """Indirizzo di una foto Pexels per la voce, o None.
+
+    Tra le prime foto della ricerca se ne prende una diversa a ogni giro
+    (la stessa voce torna ogni ~27 giorni), cosi' il canale non ripete
+    sempre la stessa immagine."""
+    query = (voce.get("foto") or voce.get("cerca") or voce.get("titolo") or "").strip()
+    if not chiave or not query:
+        return None
+    try:
+        r = get("https://api.pexels.com/v1/search", timeout=20,
+                headers={"Authorization": chiave},
+                params={"query": query, "per_page": 10, "orientation": "landscape"})
+        foto = (r.json().get("photos") or []) if r.ok else []
+    except (requests.RequestException, ValueError):
+        return None
+    if not foto:
+        return None
+    scelta = foto[oggi.toordinal() % len(foto)]
+    src = scelta.get("src") or {}
+    return src.get("large") or src.get("large2x") or src.get("original")
+
+
+def pubblica(token, canale, messaggio, foto=None, post=requests.post):
+    """Manda l'offerta: con la foto se c'e', altrimenti solo testo.
+    Torna (risposta, uscita_con_foto)."""
+    base = f"https://api.telegram.org/bot{token}"
+    if foto:
+        r = post(f"{base}/sendPhoto", timeout=30, data={
+            "chat_id": canale, "photo": foto, "caption": messaggio,
+            "parse_mode": "HTML"})
+        if r.ok:
+            return r, True
+        print(f"Foto rifiutata ({r.status_code}: {r.text[:200]}): esce solo il testo.")
+    return post(f"{base}/sendMessage", timeout=30, data={
+        "chat_id": canale, "text": messaggio, "parse_mode": "HTML",
+        "disable_web_page_preview": "true"}), False
+
+
 def main(argv):
     voci = json.loads(VOCI.read_text(encoding="utf-8"))
     oggi = datetime.now(ZoneInfo("Europe/Rome")).date()
-    messaggio = testo(voce_del_giorno(voci, oggi))
+    voce = voce_del_giorno(voci, oggi)
+    messaggio = testo(voce)
+    chiave = os.environ.get("PEXELS_API_KEY", "").strip()
     if "--prova" in argv:
         print(messaggio)
+        print("Foto:", foto_pexels(voce, oggi, chiave) if chiave else "(manca PEXELS_API_KEY)")
         return 0
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     canale = os.environ.get("TELEGRAM_CANALE_OFFERTE", "").strip()
     if not token or not canale:
         print("Canale offerte non configurato (TELEGRAM_CANALE_OFFERTE): niente da fare.")
         return 0
-    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30, data={
-        "chat_id": canale, "text": messaggio, "parse_mode": "HTML",
-        "disable_web_page_preview": "true"})
+    foto = foto_pexels(voce, oggi, chiave)
+    if not foto:
+        print("Nessuna foto trovata: esce solo il testo.")
+    r, con_foto = pubblica(token, canale, messaggio, foto)
     if not r.ok:
         print(f"Telegram ha risposto {r.status_code}: {r.text[:300]}")
         return 1
-    print("Offerta pubblicata.")
+    print("Offerta pubblicata con foto." if con_foto else "Offerta pubblicata (solo testo).")
     return 0
 
 
