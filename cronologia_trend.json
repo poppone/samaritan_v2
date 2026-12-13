@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791461280,
-    "data": "2026-10-08",
-    "titolo": "GTA 6: New Trailer Sparks Wild Theories 🔥",
-    "lingua": "en",
-    "slot": "20:00",
-    "uscita": 1791482400,
-    "formato": "short",
-    "estratto_script": "Rockstar just dropped a YouTube ad that teases a new GTA 6 trailer, featuring characters n",
-    "stile": "DONT_DO_THIS",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 trailer breakdown gameplay",
-    "fonte": "GTA 6 trailer #3 anticipation rises after YouTube ad teases Rockstar Games title (Notebookcheck)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcG5JU3Z5ZzVzTWNYVzI1VzBnd2prbWRRN2lIa3VpLXdSeFYxTW90X2pnOVhvV3VhOURRWnFOMHdaTkYwdWlIOXUxUlFmMTJmODRVUlp5aHRHVmdrR3QxYXJob1ZkcnFZMEVWYnFkLVNOeXZuRWY3c1hRWVEzWWlpZEhZUFdtT2l2bEExMU9TbFo3OXNVT19FUzBodVRyLWRzcmpIeFpQT0I2TDZOZ0NwNlMtNnRpcTExcmNLM1hyeFpMUQ?oc=5",
-    "video_id": "pF2X9C78Qqg",
-    "voce": "Alex",
-    "veste": "ghiaccio"
-  },
-  {
     "timestamp": 1791468294,
     "data": "2026-10-08",
     "titolo": "Hell Is Us: New Enemies Confirmed 🟢",
@@ -3941,5 +3923,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/gT07E3LXHP0-blTKVDNaXtOPrxCPjT0llC4sVbgx9a.mp4",
     "didascalia_tiktok": "GTA 6: il GOTY divide i fan 🕹\n\nGTA 6 ha vinto il GOTY ai TGA, ma la community è divisa. Tu sei dalla parte dei fan felici o dei critici? Lascia il tuo commento!\n\nAltre notizie su davidedurazzi.it\n\n#grandtheftautovi #curiosita #gamingita #perte"
+  },
+  {
+    "timestamp": 1797152582,
+    "data": "2026-12-13",
+    "titolo": "PS5: Gratis per tutti 🎮",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1797166800,
+    "formato": "short",
+    "estratto_script": "Un nuovo gioco gratuito per PS5 è appena arrivato! È l'occasione perfetta per arricchire l",
+    "stile": "DOMANDA_AL_PUBBLICO",
+    "gioco": "",
+    "query_video": "ps5 free game download gameplay",
+    "fonte": "Nuova occasione per i giocatori PS5: arriva un gioco da scaricare gratis (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRm1MUFU0bUpJbHpmelM0MFF6cC00cnBOQUpydGY1QVQ2c0F6Zy01d3BKU3AxYVlZd2tqZ25sQkVuNFZIOEpEMGxDNy16MDdlbkhBajBhV1M3aTJzZjE1M3U4T2dDWFZWb1dtUlVEbUtHSVkxT2xiSWV5Nk9Wb2JfNkR3TnZnMVp2d3drQ0l6SkpGazNicEQyTmJYM3Y0bHNJNDVIWVN3?oc=5",
+    "video_id": null
   }
 ]
