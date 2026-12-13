@@ -29,4 +29,5 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CANALE_OFFERTE: ${{ vars.TELEGRAM_CANALE_OFFERTE || '@offerteautogaming' }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python offerte_telegram.py
