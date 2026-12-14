@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791542681,
-    "data": "2026-10-09",
-    "titolo": "Grand Theft Auto VI: Leaked NSFW detail shocks fans 🎮",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791561600,
-    "formato": "short",
-    "estratto_script": "What if a GTA 6 leak just crossed the line? Cyberleek dropped new story clips and gameplay",
-    "stile": "EASTER_EGG_SECRET",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 gameplay",
-    "fonte": "New GTA 6 Cyberleek video has story clips, gameplay footage, and one very NSFW detail (Mashable)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFpNmVTbWtOUnBScVB0T2tFRUNyNnMyWFVTNXFuOHhCcWhiTE1ZZ3paZFJyVUdqNjljOUxPVDJkT25VTlQ0TzdPVUNfbU5NdHcycGs3bVQwenBfb1NiRkRHTFE0OGItS2FBV1lkRkpKQ3VDZm0xNWtITDdCSW8wTVJCNFpCcTh2c3J6VWRwb2ZKd29CdEE?oc=5",
-    "video_id": "owFAsOpxvi4",
-    "voce": "Alex",
-    "veste": "arena"
-  },
-  {
     "timestamp": 1791547149,
     "data": "2026-10-09",
     "titolo": "EA FC 27: Pro‑approved tactics revealed ⚽",
@@ -3947,5 +3929,21 @@
     "veste": "pulito",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/GosT380fo-M-e64PD5cxNtljWZREupg9Q2mOL46ThQ.mp4",
     "didascalia_tiktok": "Xbox Game Pass: 6 giochi gratis a gennaio 🎮\n\nScopri i sei giochi gratuiti su Xbox Game Pass per gennaio. Quale scaricherai per primo?\n\nAltre notizie su davidedurazzi.it\n\n#consigli #gamingita #perte"
+  },
+  {
+    "timestamp": 1797260580,
+    "data": "2026-12-14",
+    "titolo": "GTA 6: scoperto l'easter egg di Super Mario 🎮",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1797274800,
+    "formato": "short",
+    "estratto_script": "Un blocco sospeso ti regala cappellini! In GTA 6 è comparso un misterioso blocco ispirato ",
+    "stile": "VIRAL_HOOK_NEWS",
+    "gioco": "GTA 6",
+    "query_video": "gta 6 gameplay",
+    "fonte": "GTA 6 e il misterioso blocco di Super Mario: ecco dove si trova e come attivarlo! (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT3lKNmxfNW9vbkxFbDBHREdoWVJWNHVLeWJENmFZcWxaRkVBQVpadlpFMC02SW91YVAyNkIxcXd5NWlxMVBIVWp4U21UVk1naVNiQnVBM2hFVG1JcWdIa05kT3FjLVZkdHk0ZE1fOElDcHhrMW8zWDdzVFhudzZBR2E4dlNENTFoZTc0TEh6RkxEd3M3czk4ejEyNjd2UDRxcWc?oc=5",
+    "video_id": null
   }
 ]
