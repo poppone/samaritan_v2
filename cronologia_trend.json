@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791530789,
-    "data": "2026-10-09",
-    "titolo": "The Legend of Zelda: Majora’s Mask: su Nintendo Music 🎵",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791547200,
-    "formato": "short",
-    "estratto_script": "Finalmente i brani di The Legend of Zelda: Majora’s Mask sono disponibili su Nintendo Musi",
-    "stile": "TIER_LIST_LAMPO",
-    "gioco": "The Legend of Zelda: Majora’s Mask",
-    "query_video": "zelda majora mask music gameplay",
-    "fonte": "I brani di The Legend of Zelda: Majora’s Mask arrivano su Nintendo Music (Pokémon Millennium)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmwyZzJvM1gyOVlfbDVQTWxNamd2eTJ3eWxCRWwwME9sdUpNZDVzem9WSWhfeG1nVmdrQ21kWlRZN2xLRld2VDhwY3BNTzB3RkJ5aGIwejAxZTJPTXBBQXJWVnc1NmpBMGxwbzZsa1k2TVZKaWVYdFlsdnd5Zy1JWmdjYlpqbHU0R3ZiZ2RBTUNoVHZtdEFQZnhrSFhwSmxMckxGRGZQZ3lILTlQT2RtTFZZTXE3ZldUaktWVkRB?oc=5",
-    "video_id": "B9bhhnuLyh0",
-    "voce": "Davide",
-    "veste": "pulito"
-  },
-  {
     "timestamp": 1791542681,
     "data": "2026-10-09",
     "titolo": "Grand Theft Auto VI: Leaked NSFW detail shocks fans 🎮",
@@ -3945,5 +3927,21 @@
     "veste": "fuoco",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/hDzTwsDU5eg-argL1J2RURPuN7gNJyTkKSrJUn3brn.mp4",
     "didascalia_tiktok": "GTA 6: premi per gli studenti? 🎮\n\nScopri se le scuole stanno regalando premi legati a GTA 6. È davvero una buona idea? Commenta la tua opinione!\n\nAltre notizie su davidedurazzi.it\n\n#gta6 #rumor #gamingita #perte"
+  },
+  {
+    "timestamp": 1797239021,
+    "data": "2026-12-14",
+    "titolo": "Xbox Game Pass: 6 giochi gratis a gennaio 🎮",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1797253200,
+    "formato": "short",
+    "estratto_script": "6 giochi gratis in gennaio? No, è vero! Xbox Game Pass ha confermato sei titoli gratuiti p",
+    "stile": "DONT_DO_THIS",
+    "gioco": "",
+    "query_video": "xbox game pass gameplay",
+    "fonte": "Xbox Game Pass: 6 giochi gratis già confermati a gennaio (SpazioGames)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR09oVUxKTV84TUJSZjN4czJaTFFEOUhNZXdEaV9Qa3RsZmRCQlA1QnRkejFZeWNyeVBVd2EwMFBsLW5qLVhnOGFfbkxXel9qNklvSVR3ZHdTNlRKaE83SmpaNXZnUWs2MVphLXU0NnRSY2N1RFRJcE5rV3V5cktRSk05WFY5b3RsYm1DbnBkdHlHSmdyV3NiR0RXYmptajZkNk91b3dmdw?oc=5",
+    "video_id": null
   }
 ]
