@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791547149,
-    "data": "2026-10-09",
-    "titolo": "EA FC 27: Pro‑approved tactics revealed ⚽",
-    "lingua": "en",
-    "slot": "20:00",
-    "uscita": 1791568800,
-    "formato": "short",
-    "estratto_script": "The most boring formation can actually win. Red Bull just released pro‑approved custom tac",
-    "stile": "SEAMLESS_LOOP_FACTS",
-    "gioco": "EA FC 27",
-    "query_video": "EA FC 27 tactics gameplay",
-    "fonte": "Master EA FC 27 with these pro-approved custom tactics (Red Bull)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGNm9RLURMZzd1TnV6SzU5MXlqekR4Wi15WmlzMmNFWFd3VFRsOGNZYzJVWXp5UUVzOHBxMTFQRU00a2tHd25kTTZVbUdfX0RuZmZfMldaS1Q0SFdnRXVOd1ZvMDFsX0pRTXo0?oc=5",
-    "video_id": "aUKgSfnwFR4",
-    "voce": "Alex",
-    "veste": "notte"
-  },
-  {
     "timestamp": 1791552344,
     "data": "2026-10-09",
     "titolo": "GTA 6: Leaked footage hints unseen feature 🚀",
@@ -3949,5 +3931,21 @@
     "veste": "arena",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/kI35ZNeFQ3A-5m0Tc20cwpxkZ2fPGcQin9Yg7ZhK46.mp4",
     "didascalia_tiktok": "GTA 6: scoperto l'easter egg di Super Mario 🎮\n\nÈ stato trovato un easter egg di Super Mario dentro GTA 6: un blocco sospeso che rilascia cappellini. Hai già provato? Lascia un commento!\n\nAltre notizie su davidedurazzi.it\n\n#gta6 #newsgaming #gamingita #perte"
+  },
+  {
+    "timestamp": 1797325427,
+    "data": "2026-12-15",
+    "titolo": "Ocarina di Zelda: il regalo nerd che non può mancare 🎶",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1797339600,
+    "formato": "short",
+    "estratto_script": "La ocarina di Zelda arriva in versione ufficiale, ma la domanda è: sei pronto a farla suon",
+    "stile": "TIER_LIST_LAMPO",
+    "gioco": "Zelda: Breath of the Wild",
+    "query_video": "zelda ocarina official gameplay",
+    "fonte": "Amazon: disponibile l'ocarina di Zelda con licenza ufficiale, regalo nerd perfetto (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSkhJUEc4eDRSVkotbW5YQVdhTVpLVktncExWcjdHcHd3c19oRk1zVTlwR1NZT3Q3VU55NklLOFVqb2J0ZlowaVhYRWRvN3ZfNEJ0bU5FTV9fZUxxWkNIRUtZTmFGeEFBQmh2eHRPSHF3TFoxSTB4TkhIcEhWMi00RmhfeEp1YU9BM3FSZ3FRaF8wRWRRTmpvUGNwNTE1T2EyS1N1bGNJWW0tT0dLMElTbndxR2xvZw?oc=5",
+    "video_id": null
   }
 ]
