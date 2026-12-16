@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791626415,
-    "data": "2026-10-10",
-    "titolo": "Mafia III: Free native PS5 upgrade 🚀",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791648000,
-    "formato": "short",
-    "estratto_script": "Mafia just dropped a native next‑gen version—for free? The Otaku’s Study confirms Mafia II",
-    "stile": "TIER_LIST_LAMPO",
-    "gioco": "Mafia III",
-    "query_video": "mafia iii gameplay",
-    "fonte": "Mafia III Gets Native PS5 And Xbox Series X|S Release, Free Upgrade Route (The Otaku's Study)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYS00c0tMX05NMk9HNDRDWnlxUWdwN2E2QWNUcVEzNDZnSVlwU0N4V0ctXzVKZEJhMWlPcUMtSW9UbFd3SUJxU0JUaW9VQ01pb1dTeTFMb0FXZWxGVU1CaGxBY0xDRDNQaFRtYkc3MWN2Mjd3Y3N5RTZmVDVsQVlpakZsbXFua2FnWXNCMDlKa1hqNlczNWV5YzB4cS13VmVvMHRNVTdldS1RNVFtZFpSX2VTMjF6SmEwU2c?oc=5",
-    "video_id": "I63NBLPi9ag",
-    "voce": "Alex",
-    "veste": "pulito"
-  },
-  {
     "timestamp": 1791631032,
     "data": "2026-10-10",
     "titolo": "GTA 6: Merch frenzy hits neon pinks 🌟",
@@ -3955,5 +3937,21 @@
     "veste": "fuoco",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/fEPZvXmTMUE-SlcIGQt22r2lkCW2dI37oNPKRNEsps.mp4",
     "didascalia_tiktok": "Battlefield 6: la nuova stagione Tidal Strike è qui 🌊\n\nScopri cosa porta la stagione 4 di Battlefield 6 in Italia. Nuove mappe, veicoli navali e tempeste dinamiche ti aspettano. Ti piace il nuovo bilanciamento? Commenta qui sotto!\n\nAltre notizie su davidedurazzi.it\n\n#battlefield6 #rumor #gamingita #perte"
+  },
+  {
+    "timestamp": 1797431661,
+    "data": "2026-12-16",
+    "titolo": "GTA 6: tatuaggio segreto in un arcade 🕹",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1797447600,
+    "formato": "short",
+    "estratto_script": "Un tatuaggio nascosto dentro un arcade: un easter egg colorato che sorprende tutti. Un cab",
+    "stile": "DONT_DO_THIS",
+    "gioco": "GTA 6",
+    "query_video": "gta 6 gameplay",
+    "fonte": "Un tatuaggio segreto di GTA 6 è nascosto dentro un cabinato arcade? (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckNHalBXcGt3M1h5SDkxbS1KZnktajc2SDJfcE02endBTUhsZG5mMkItc2hhWGhsckJLa2JDWGd1T0ZCZmJPV2RRdms0ZTFfMU9HX2wxaWhiRV96MEFyR0lZOE9STDU0T18xSWFfOGpLdWpET3JJUzFWTW1DWkhLcFRST3JVOXhFa0F1NWJRQXluRDRJUS1R?oc=5",
+    "video_id": null
   }
 ]
