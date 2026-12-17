@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791631032,
-    "data": "2026-10-10",
-    "titolo": "GTA 6: Merch frenzy hits neon pinks 🌟",
-    "lingua": "en",
-    "slot": "20:00",
-    "uscita": 1791655200,
-    "formato": "short",
-    "estratto_script": "The official GTA 6 merchandise is now live and already selling out fast. The collection fe",
-    "stile": "EASTER_EGG_SECRET",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 merch gameplay",
-    "fonte": "'GTA 6' official merch is live, and it's already selling out: Where to buy (Mashable)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcnRrenQzLUk4MjExZ1AtaWVRbkdsV2lMOExfckd1cGRXblpBRkxmX1JQOE9MWUNzb3NzaEVEQkpXUFdFcFlUVkZubzlvWWdsVUs4VlR5T00xZjFmU2JxYk9vVDVxanlpdFNsTy1MczBic2lJMXhIeE9XRUo2Wk1pd0k5dHkyZw?oc=5",
-    "video_id": "TYrEcvVGWbE",
-    "voce": "Alex",
-    "veste": "arena"
-  },
-  {
     "timestamp": 1791636031,
     "data": "2026-10-10",
     "titolo": "Pokémon: Kyle Juszczyk’s Viral Football Lineup 🤯",
@@ -3957,5 +3939,21 @@
     "veste": "pulito",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/0lOPNT_tgE0-vOEwUspJbWbdk8xWQ4KcSqZqQlqwSy.mp4",
     "didascalia_tiktok": "GTA 6: tatuaggio segreto in un arcade 🕹\n\nUn cabinato arcade nasconde un tatuaggio segreto in GTA 6. Hai già trovato l'easter egg? Commenta qui sotto!\n\nAltre notizie su davidedurazzi.it\n\n#gta6 #consigli #gamingita #perte"
+  },
+  {
+    "timestamp": 1797491963,
+    "data": "2026-12-17",
+    "titolo": "Pokémon TCG Pocket: nuova espansione disponibile 🐟",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1797512400,
+    "formato": "short",
+    "estratto_script": "Scopri l’espansione La Leggenda del Mare Argentato, ora disponibile per tutti! Un aggiorna",
+    "stile": "EASTER_EGG_SECRET",
+    "gioco": "Pokémon TCG Pocket",
+    "query_video": "pokemon tcg pocket gameplay",
+    "fonte": "Pokemon TCG Pocket: l'espansione La Leggenda del Mare Argentato è disponibile per tutti (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEdaZ0tDaGROMm9pOTZsUWotTDMzZExfLXBLUHN1TGNaS2kxSlc1QWh1RzFDQVNRWjFRdExHS2hjSy1UbXJZRWZhcUtoNWM3Wnc0SWJJUU4zOU5uREUzTC1BQ05ZWWFtYmNWMmhjSzJrN3Fha19yaDdWRGY4OVhlc1MxdXg3RkprTlJtd01vRV9paW5FVE9zeTFaT0RuMWpwdi1jM1dZdXh6UHNpSVl6ZlJ2QnFEZw?oc=5",
+    "video_id": null
   }
 ]
