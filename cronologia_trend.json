@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791713389,
-    "data": "2026-10-11",
-    "titolo": "The Legend of Zelda: Nintendo chief spills the tea 🤯",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791734400,
-    "formato": "short",
-    "estratto_script": "You think Zelda is just a fantasy adventure? Nintendo of America’s chief just broke her fi",
-    "stile": "MYTH_BUSTING_VIRAL",
-    "gioco": "The Legend of Zelda",
-    "query_video": "zelda gameplay",
-    "fonte": "Nintendo of America Chief Breaks Down Her First Year: ‘Zelda’ Live-Action Movie, ‘GTA 6,’ Third-Party Game Goals and More (Variety)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaVJ6RTlmbWsybkp4bEtfemtWS2IxYmoxMHFZOVJRUHlhb2hNSTFLZHpUaklEQm9oY19SYjNQdTlUZi1UZ3FmWWFLNXBsMWx2ZS1ONlo5ekt4T2FqT3JUVTMwU1BzcnRNRHhtd2kxMWtxS0Y0c1dvTVBJbE5YaFQ5U3UydUZpenVETzdNMTJOUnViamFhUzBmdkRLcVBua2tteUx6MnFmeXI4Ym1qaU5FRw?oc=5",
-    "video_id": "FX1kiI-BADo",
-    "voce": "Alex",
-    "veste": "fuoco"
-  },
-  {
     "timestamp": 1791718154,
     "data": "2026-10-11",
     "titolo": "Grand Theft Auto VI: Leaker threatens doomsday if meme 🚀",
@@ -3963,5 +3945,21 @@
     "veste": "ghiaccio",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/EZdx7RquxZ0-Nx0q3Fl2dB4miREA6g3aZS0lsGujTR.mp4",
     "didascalia_tiktok": "GTA 6: il lancio più grande di sempre 🚀\n\nGTA 6 ha registrato il più grande lancio di sempre negli USA. Che impatto avrà sul futuro dei giochi open‑world?\n\nAltre notizie su davidedurazzi.it\n\n#gta6 #newsgaming #gamingita #perte"
+  },
+  {
+    "timestamp": 1797587339,
+    "data": "2026-12-18",
+    "titolo": "Zelda: i migliori Switch 2 del 2026? 🎮",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1797620400,
+    "formato": "short",
+    "estratto_script": "Zelda, Resident Evil o Pokémon: chi domina la Switch 2 nel 2026? Metacritic ha messo a fuo",
+    "stile": "TIER_LIST_LAMPO",
+    "gioco": "Zelda",
+    "query_video": "zelda switch 2 gameplay",
+    "fonte": "Zelda, Resident Evil e Pokémon: quali sono i migliori giochi Nintendo Switch 2 del 2026? (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNnpyQWpoNi0wZzhPYzZVZVpYeEhkMklCeUVRWVlBQ0JZTUFLNzZzUGtUZThKVzVUam1Jal9SWU1ERW0taWVwSHgzSDQ0aFVpT3UzRXEtdmJwZW5QMXpUYzAzSFQ0UUpaRVU0Nm5hbkVuSnk0RC0xd1hkUGdWa3F5c0o0Q2YxaWk1djhwZ0JUZUdzT3A4aUxpSWY4RlNpZzlZUjAzcng4SUE1S05UQWM0?oc=5",
+    "video_id": null
   }
 ]
