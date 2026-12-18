@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791702936,
-    "data": "2026-10-11",
-    "titolo": "Nuovo PS5 gratis: il combattimento tra vicini 🎮",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791720000,
-    "formato": "short",
-    "estratto_script": "La pazienza svanisce quando un gioco gratis costringe a scontrarsi col vicino di casa. Il ",
-    "stile": "DONT_DO_THIS",
-    "gioco": "PS5",
-    "query_video": "ps5 free game gameplay",
-    "fonte": "Scarica subito il nuovo gioco gratis per PS5 che sta spopolando tra i giocatori (Everyeye.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3BCTk0tUzhscTIxMXdRaXE4dXJXdmdnd2lsc2tYODJacFZzWU1Nb01rLTR0MEduT01fYy1kTDJJRW9rNlN0RVVPUG5ndUZVX1NWUm5iY25DNWdyUUdKRkxXTFpFbHl2NTRiU09XMkFENXE5WUU3X0xsVW9fQzlWZkFKNmx3WHlFX0x4QnI3SW9LSlk?oc=5",
-    "video_id": "HNlwlxrBTWk",
-    "voce": "Brando VOx",
-    "veste": "ghiaccio"
-  },
-  {
     "timestamp": 1791713389,
     "data": "2026-10-11",
     "titolo": "The Legend of Zelda: Nintendo chief spills the tea 🤯",
@@ -3961,5 +3943,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/o5kjozpgxYA-lpDs7bfXh0dB7ghNXCSStvoQFplWSt.mp4",
     "didascalia_tiktok": "Pac-Man: 5 icone pop che hanno cambiato tutto 🎮\n\nScopri le 5 icone che hanno rivoluzionato il gaming. Qual è la tua preferita? Lascia un commento!\n\nAltre notizie su davidedurazzi.it\n\n#pacman #gamingita #perte"
+  },
+  {
+    "timestamp": 1797575741,
+    "data": "2026-12-18",
+    "titolo": "GTA 6: il lancio più grande di sempre 🚀",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1797598800,
+    "formato": "short",
+    "estratto_script": "Il lancio di GTA 6 ha frantumato ogni record negli USA, secondo i dati di Circana. Un even",
+    "stile": "VIRAL_HOOK_NEWS",
+    "gioco": "GTA 6",
+    "query_video": "gta 6 launch event gameplay",
+    "fonte": "GTA 6 ha avuto il più grande lancio di sempre per un videogioco negli USA (Multiplayer.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaU1IUEViMHp4cENmam5uUWZxeTREZzE4MnJmUXJOUWVaa1NZV09BbEZRaU1vTzJCa0FEWHMwZ09wYmlsbDFlZDA5NEhfeG5RU2MtN1ZPQjBobUNJakcyT2psY0IyYXNlTzBCSWlQb0d4aE8yOHNhOGxyNTgzNWlDSE5GWG50alJRN19haHUwazFxM29yMUU5NGZDMXJ6dlZDdkx1bDNwU25yZw?oc=5",
+    "video_id": null
   }
 ]
