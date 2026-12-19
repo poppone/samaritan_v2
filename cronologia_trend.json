@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791723521,
-    "data": "2026-10-11",
-    "titolo": "Pokémon: Last‑minute Prime Day steals you’ll regret 🤑",
-    "lingua": "en",
-    "slot": "21:00",
-    "uscita": 1791745200,
-    "formato": "short",
-    "estratto_script": "October’s Prime Day is your last chance to grab strong savings on Pokémon cards, Nintendo ",
-    "stile": "EASTER_EGG_SECRET",
-    "gioco": "Pokémon",
-    "query_video": "pokemon prime day deals gameplay",
-    "fonte": "Best last chance October Prime Day Pokémon deals 2026: 30th Celebration ETB, Nintendo Switch, Lego (Mashable)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51UVRiWWtMYjlSMXAwZlNrbGR3OW1CbFUwbm9XY1M5ZDVJRnlPODd3Q0VWMXlCemNTeEJRTkk2OFNZSXUxVFZoRHhDYjJIaXhUenhWZ2hMemNxVF8tdC12TEJwY3JOR3pTX01jdWVha2NIYzl5aXdQYjUtTFY?oc=5",
-    "video_id": "2QwVOrJy6vs",
-    "voce": "Alex",
-    "veste": "arena"
-  },
-  {
     "timestamp": 1791789924,
     "data": "2026-10-12",
     "titolo": "Super Mario in Elden Ring: il mashup AI che spaventa 🎮",
@@ -3967,5 +3949,21 @@
     "veste": "pulito",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/avnVcfalZ6A-YreWpQRNvH4X6vsd8jJ2z6Zzi8Scu6.mp4",
     "didascalia_tiktok": "GTA 6: 5 miliardi di incassi, 80% su PS5 🎮\n\nScopri il sorprendente split di incassi di GTA 6 e perché la PS5 domina. Qual è la tua console preferita? Commenta qui sotto!\n\nAltre notizie su davidedurazzi.it\n\n#grandtheftautovi #curiosita #gamingita #perte"
+  },
+  {
+    "timestamp": 1797672288,
+    "data": "2026-12-19",
+    "titolo": "Zelda: il film che ti fa dimenticare il 2027 🎬",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1797706800,
+    "formato": "short",
+    "estratto_script": "Il 22 dicembre non è un nuovo gioco, è un film. Zelda ha un Direct dedicato al cinema. Il ",
+    "stile": "DONT_DO_THIS",
+    "gioco": "The Legend of Zelda",
+    "query_video": "zelda movie trailer gameplay",
+    "fonte": "The Legend of Zelda, Nintendo Direct sul film il 22 dicembre alle 15 in Italia (Meteora Web)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWmEtOTBoSktWX1pwa3dNRTlXY0FiaUtneEVwZnFvUEsyYmVSR1hHaGUxZ3J3a1JpN2d0VVFtbkpoNHFGSG9FN3ZqZlQzYlZseFlHQ0VuQ0VmZFVkTjFuaDQ1SExfQ3lyT3hsOFEyTXVFdlNNY0pCRlVER2JKdDZCU1o2R1A0T1NtU29NdmphUUFFU2tnMlJNQzhBZEJIVV9wdENfQmhoUTE?oc=5",
+    "video_id": null
   }
 ]
