@@ -1,10 +1,10 @@
 {
-  "aggiornato": "2026-12-19",
-  "dati_fino_al": "2026-12-16",
+  "aggiornato": "2026-12-20",
+  "dati_fino_al": "2026-12-17",
   "video": {
     "UafJILxAJjE": {
-      "views": 2311,
-      "averageViewPercentage": 88.04,
+      "views": 2324,
+      "averageViewPercentage": 88.14,
       "averageViewDuration": 15,
       "likes": 41,
       "comments": 0,
@@ -91,7 +91,7 @@
       "subscribersGained": 0
     },
     "2TFPeMl1nX0": {
-      "views": 1236,
+      "views": 1237,
       "averageViewPercentage": 69.8,
       "averageViewDuration": 15,
       "likes": 27,
@@ -131,8 +131,8 @@
       "subscribersGained": 0
     },
     "OLjHmp4jScU": {
-      "views": 1135,
-      "averageViewPercentage": 56.779999999999994,
+      "views": 1137,
+      "averageViewPercentage": 56.82000000000001,
       "averageViewDuration": 11,
       "likes": 10,
       "comments": 0,
@@ -179,8 +179,8 @@
       "subscribersGained": 0
     },
     "7aha5-UvgF4": {
-      "views": 1105,
-      "averageViewPercentage": 44.03,
+      "views": 1110,
+      "averageViewPercentage": 43.99,
       "averageViewDuration": 16,
       "likes": 4,
       "comments": 0,
@@ -243,8 +243,8 @@
       "subscribersGained": 0
     },
     "LAY6LTJRZ7I": {
-      "views": 1054,
-      "averageViewPercentage": 85.92,
+      "views": 1055,
+      "averageViewPercentage": 85.78,
       "averageViewDuration": 22,
       "likes": 14,
       "comments": 0,
@@ -338,6 +338,14 @@
       "comments": 0,
       "subscribersGained": 2
     },
+    "z1P8Ww3NMeM": {
+      "views": 1012,
+      "averageViewPercentage": 54.05,
+      "averageViewDuration": 21,
+      "likes": 19,
+      "comments": 0,
+      "subscribersGained": 0
+    },
     "Hsw82cK6GAM": {
       "views": 1010,
       "averageViewPercentage": 62.7,
@@ -370,14 +378,6 @@
       "comments": 0,
       "subscribersGained": 0
     },
-    "SmE3oRuEo3M": {
-      "views": 981,
-      "averageViewPercentage": 46.27,
-      "averageViewDuration": 12,
-      "likes": 11,
-      "comments": 0,
-      "subscribersGained": 1
-    },
     "6t8DS1UDAPY": {
       "views": 980,
       "averageViewPercentage": 50.24000000000001,
@@ -385,6 +385,14 @@
       "likes": 15,
       "comments": 0,
       "subscribersGained": 2
+    },
+    "l7ZTW4kuxQQ": {
+      "views": 973,
+      "averageViewPercentage": 40.62,
+      "averageViewDuration": 14,
+      "likes": 8,
+      "comments": 0,
+      "subscribersGained": 1
     },
     "GDgk5-0BOS0": {
       "views": 971,
@@ -426,6 +434,14 @@
       "comments": 0,
       "subscribersGained": 1
     },
+    "ZMN-z6cHvvg": {
+      "views": 950,
+      "averageViewPercentage": 35.11,
+      "averageViewDuration": 13,
+      "likes": 13,
+      "comments": 1,
+      "subscribersGained": 1
+    },
     "L4agTom6nRE": {
       "views": 946,
       "averageViewPercentage": 64.38,
@@ -457,22 +473,6 @@
       "likes": 20,
       "comments": 1,
       "subscribersGained": 3
-    },
-    "l7ZTW4kuxQQ": {
-      "views": 940,
-      "averageViewPercentage": 40.28,
-      "averageViewDuration": 14,
-      "likes": 8,
-      "comments": 0,
-      "subscribersGained": 1
-    },
-    "z1P8Ww3NMeM": {
-      "views": 939,
-      "averageViewPercentage": 53.64,
-      "averageViewDuration": 20,
-      "likes": 18,
-      "comments": 0,
-      "subscribersGained": 0
     },
     "S-erHNaDmBU": {
       "views": 935,
@@ -507,8 +507,8 @@
       "subscribersGained": 0
     },
     "T-mKvYwC16A": {
-      "views": 918,
-      "averageViewPercentage": 82.87,
+      "views": 921,
+      "averageViewPercentage": 82.65,
       "averageViewDuration": 18,
       "likes": 12,
       "comments": 0,
@@ -523,8 +523,8 @@
       "subscribersGained": 4
     },
     "X0SFiHnWCss": {
-      "views": 902,
-      "averageViewPercentage": 151.38,
+      "views": 906,
+      "averageViewPercentage": 150.99,
       "averageViewDuration": 36,
       "likes": 10,
       "comments": 0,
@@ -603,15 +603,15 @@
       "subscribersGained": 0
     },
     "MiY3A0Gq4NM": {
-      "views": 776,
-      "averageViewPercentage": 48.41,
+      "views": 778,
+      "averageViewPercentage": 48.09,
       "averageViewDuration": 11,
       "likes": 1,
       "comments": 0,
       "subscribersGained": 0
     },
     "Owns_zy69r0": {
-      "views": 771,
+      "views": 772,
       "averageViewPercentage": 60.72,
       "averageViewDuration": 13,
       "likes": 7,
@@ -658,14 +658,6 @@
       "comments": 1,
       "subscribersGained": 0
     },
-    "ZMN-z6cHvvg": {
-      "views": 737,
-      "averageViewPercentage": 33.04,
-      "averageViewDuration": 12,
-      "likes": 10,
-      "comments": 1,
-      "subscribersGained": 1
-    },
     "cw-FGyNrSws": {
       "views": 734,
       "averageViewPercentage": 44.41,
@@ -699,10 +691,18 @@
       "subscribersGained": 1
     },
     "bIrvRFBEvcg": {
-      "views": 702,
-      "averageViewPercentage": 99.77,
+      "views": 703,
+      "averageViewPercentage": 99.64,
       "averageViewDuration": 24,
       "likes": 12,
+      "comments": 0,
+      "subscribersGained": 1
+    },
+    "0lOPNT_tgE0": {
+      "views": 695,
+      "averageViewPercentage": 72.96,
+      "averageViewDuration": 13,
+      "likes": 5,
       "comments": 0,
       "subscribersGained": 1
     },
@@ -714,14 +714,6 @@
       "comments": 0,
       "subscribersGained": 0
     },
-    "0lOPNT_tgE0": {
-      "views": 668,
-      "averageViewPercentage": 73.98,
-      "averageViewDuration": 13,
-      "likes": 5,
-      "comments": 0,
-      "subscribersGained": 1
-    },
     "7p14fPOwsmY": {
       "views": 656,
       "averageViewPercentage": 35.59,
@@ -731,8 +723,8 @@
       "subscribersGained": 0
     },
     "oF6C6PDqosI": {
-      "views": 637,
-      "averageViewPercentage": 73.43,
+      "views": 639,
+      "averageViewPercentage": 73.69,
       "averageViewDuration": 16,
       "likes": 10,
       "comments": 0,
@@ -754,6 +746,14 @@
       "comments": 0,
       "subscribersGained": 0
     },
+    "pe-2uou9Umw": {
+      "views": 588,
+      "averageViewPercentage": 55.34,
+      "averageViewDuration": 12,
+      "likes": 2,
+      "comments": 0,
+      "subscribersGained": 0
+    },
     "4KJDBHDbdUQ": {
       "views": 586,
       "averageViewPercentage": 45.7,
@@ -761,22 +761,6 @@
       "likes": 8,
       "comments": 0,
       "subscribersGained": 4
-    },
-    "pe-2uou9Umw": {
-      "views": 586,
-      "averageViewPercentage": 55.57,
-      "averageViewDuration": 12,
-      "likes": 2,
-      "comments": 0,
-      "subscribersGained": 0
-    },
-    "8uRatSeuHUk": {
-      "views": 569,
-      "averageViewPercentage": 48,
-      "averageViewDuration": 14,
-      "likes": 9,
-      "comments": 0,
-      "subscribersGained": 0
     },
     "KvGNP5Hh3YA": {
       "views": 566,
@@ -802,6 +786,14 @@
       "comments": 0,
       "subscribersGained": 1
     },
+    "RF5snqH4pnY": {
+      "views": 545,
+      "averageViewPercentage": 28.76,
+      "averageViewDuration": 9,
+      "likes": 1,
+      "comments": 0,
+      "subscribersGained": 0
+    },
     "zAO9UtVFXMI": {
       "views": 544,
       "averageViewPercentage": 36.73,
@@ -819,24 +811,24 @@
       "subscribersGained": 0
     },
     "nCWQwQJS3ZM": {
-      "views": 526,
-      "averageViewPercentage": 78.02,
+      "views": 529,
+      "averageViewPercentage": 77.53,
       "averageViewDuration": 12,
       "likes": 6,
       "comments": 0,
       "subscribersGained": 1
     },
     "1NnL03Z11Gc": {
-      "views": 523,
-      "averageViewPercentage": 53.03,
+      "views": 525,
+      "averageViewPercentage": 53.52,
       "averageViewDuration": 9,
       "likes": 1,
       "comments": 0,
       "subscribersGained": 0
     },
     "QMpwiwXyJ7o": {
-      "views": 519,
-      "averageViewPercentage": 63.1,
+      "views": 525,
+      "averageViewPercentage": 63.35999999999999,
       "averageViewDuration": 14,
       "likes": 4,
       "comments": 1,
@@ -851,7 +843,7 @@
       "subscribersGained": 0
     },
     "0do2JjGz3S4": {
-      "views": 502,
+      "views": 503,
       "averageViewPercentage": 49.33,
       "averageViewDuration": 14,
       "likes": 1,
@@ -891,8 +883,8 @@
       "subscribersGained": 0
     },
     "Fa_HeSYzGhs": {
-      "views": 480,
-      "averageViewPercentage": 57.32000000000001,
+      "views": 482,
+      "averageViewPercentage": 57.31,
       "averageViewDuration": 14,
       "likes": 4,
       "comments": 0,
@@ -970,6 +962,14 @@
       "comments": 0,
       "subscribersGained": 0
     },
+    "GosT380fo-M": {
+      "views": 398,
+      "averageViewPercentage": 62.13000000000001,
+      "averageViewDuration": 11,
+      "likes": 5,
+      "comments": 0,
+      "subscribersGained": 1
+    },
     "QTXfv3FWOhE": {
       "views": 388,
       "averageViewPercentage": 54.92,
@@ -982,14 +982,6 @@
       "views": 384,
       "averageViewPercentage": 50.91,
       "averageViewDuration": 12,
-      "likes": 5,
-      "comments": 0,
-      "subscribersGained": 1
-    },
-    "GosT380fo-M": {
-      "views": 383,
-      "averageViewPercentage": 55.35,
-      "averageViewDuration": 9,
       "likes": 5,
       "comments": 0,
       "subscribersGained": 1
@@ -1017,6 +1009,14 @@
       "likes": 4,
       "comments": 0,
       "subscribersGained": 0
+    },
+    "OMsybBU6DBU": {
+      "views": 371,
+      "averageViewPercentage": 42.32,
+      "averageViewDuration": 15,
+      "likes": 2,
+      "comments": 0,
+      "subscribersGained": 1
     },
     "kI35ZNeFQ3A": {
       "views": 369,
@@ -1051,8 +1051,8 @@
       "subscribersGained": 0
     },
     "pkYYVJyaKOo": {
-      "views": 356,
-      "averageViewPercentage": 59.260000000000005,
+      "views": 357,
+      "averageViewPercentage": 59.23,
       "averageViewDuration": 9,
       "likes": 1,
       "comments": 0,
@@ -1123,8 +1123,8 @@
       "subscribersGained": 0
     },
     "BnwLUPJhR_w": {
-      "views": 316,
-      "averageViewPercentage": 240.93,
+      "views": 320,
+      "averageViewPercentage": 239.82000000000002,
       "averageViewDuration": 50,
       "likes": 5,
       "comments": 0,
@@ -1218,13 +1218,13 @@
       "comments": 1,
       "subscribersGained": 1
     },
-    "Va_15B-z8t4": {
+    "ZMIMrl0J5l8": {
       "views": 269,
-      "averageViewPercentage": 55.91,
-      "averageViewDuration": 14,
-      "likes": 5,
+      "averageViewPercentage": 69.73,
+      "averageViewDuration": 10,
+      "likes": 4,
       "comments": 0,
-      "subscribersGained": 0
+      "subscribersGained": 1
     },
     "GgTH0AD9qO8": {
       "views": 268,
@@ -1233,14 +1233,6 @@
       "likes": 5,
       "comments": 0,
       "subscribersGained": 0
-    },
-    "ZMIMrl0J5l8": {
-      "views": 266,
-      "averageViewPercentage": 69.37,
-      "averageViewDuration": 10,
-      "likes": 4,
-      "comments": 0,
-      "subscribersGained": 1
     },
     "3GjIPZVmAj8": {
       "views": 264,
@@ -1267,8 +1259,8 @@
       "subscribersGained": 0
     },
     "4hEbtkD5lw8": {
-      "views": 251,
-      "averageViewPercentage": 58.74,
+      "views": 252,
+      "averageViewPercentage": 60.24,
       "averageViewDuration": 9,
       "likes": 0,
       "comments": 0,
@@ -1279,14 +1271,6 @@
       "averageViewPercentage": 33.56,
       "averageViewDuration": 8,
       "likes": 5,
-      "comments": 0,
-      "subscribersGained": 0
-    },
-    "4AD5dv7FQrA": {
-      "views": 248,
-      "averageViewPercentage": 54.97,
-      "averageViewDuration": 16,
-      "likes": 1,
       "comments": 0,
       "subscribersGained": 0
     },
@@ -1322,19 +1306,19 @@
       "comments": 0,
       "subscribersGained": 0
     },
+    "RtlJ3NntkqI": {
+      "views": 231,
+      "averageViewPercentage": 73.53,
+      "averageViewDuration": 18,
+      "likes": 2,
+      "comments": 0,
+      "subscribersGained": 0
+    },
     "UpmDRnWvTl0": {
       "views": 231,
       "averageViewPercentage": 53.06999999999999,
       "averageViewDuration": 14,
       "likes": 6,
-      "comments": 0,
-      "subscribersGained": 0
-    },
-    "RtlJ3NntkqI": {
-      "views": 230,
-      "averageViewPercentage": 73.53,
-      "averageViewDuration": 18,
-      "likes": 2,
       "comments": 0,
       "subscribersGained": 0
     },
@@ -1514,11 +1498,11 @@
       "comments": 0,
       "subscribersGained": 0
     },
-    "OMsybBU6DBU": {
+    "8uRatSeuHUk": {
       "views": 150,
-      "averageViewPercentage": 46.22,
-      "averageViewDuration": 16,
-      "likes": 1,
+      "averageViewPercentage": 52.900000000000006,
+      "averageViewDuration": 15,
+      "likes": 3,
       "comments": 0,
       "subscribersGained": 0
     },
@@ -1571,9 +1555,9 @@
       "subscribersGained": 0
     },
     "9WjBk1zg4qQ": {
-      "views": 135,
-      "averageViewPercentage": 38.67,
-      "averageViewDuration": 39,
+      "views": 136,
+      "averageViewPercentage": 39.08,
+      "averageViewDuration": 40,
       "likes": 1,
       "comments": 0,
       "subscribersGained": 0
@@ -1601,6 +1585,22 @@
       "likes": 0,
       "comments": 0,
       "subscribersGained": 0
+    },
+    "aNt8YQ3W9Qs": {
+      "views": 127,
+      "averageViewPercentage": 90.38,
+      "averageViewDuration": 22,
+      "likes": 0,
+      "comments": 0,
+      "subscribersGained": 0
+    },
+    "hhrhn75KyKE": {
+      "views": 123,
+      "averageViewPercentage": 152.89,
+      "averageViewDuration": 38,
+      "likes": 6,
+      "comments": 1,
+      "subscribersGained": 0
     }
   },
   "ricerche": [
@@ -1614,7 +1614,7 @@
     },
     {
       "termine": "minecraft",
-      "views": 125
+      "views": 126
     },
     {
       "termine": "gta 6",
@@ -1665,10 +1665,6 @@
       "views": 33
     },
     {
-      "termine": "sandalo meme",
-      "views": 30
-    },
-    {
       "termine": "il pokémon leggendario",
       "views": 29
     },
@@ -1677,11 +1673,19 @@
       "views": 29
     },
     {
+      "termine": "sandalo meme",
+      "views": 28
+    },
+    {
       "termine": "pokemon rubin switch",
       "views": 23
     },
     {
       "termine": "zelda breath of the wild",
+      "views": 23
+    },
+    {
+      "termine": "video di gta 6",
       "views": 21
     },
     {
@@ -1690,10 +1694,6 @@
     },
     {
       "termine": "the alighieri circle",
-      "views": 19
-    },
-    {
-      "termine": "video di gta 6",
       "views": 19
     },
     {
@@ -1708,11 +1708,11 @@
   "sorgenti": [
     {
       "sorgente": "SHORTS",
-      "views": 119209
+      "views": 118535
     },
     {
       "sorgente": "YT_SEARCH",
-      "views": 13394
+      "views": 13421
     },
     {
       "sorgente": "SUBSCRIBER",
@@ -1720,11 +1720,11 @@
     },
     {
       "sorgente": "YT_OTHER_PAGE",
-      "views": 815
+      "views": 808
     },
     {
       "sorgente": "YT_CHANNEL",
-      "views": 651
+      "views": 645
     },
     {
       "sorgente": "EXT_URL",
