@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791803779,
-    "data": "2026-10-12",
-    "titolo": "The Crew Motorfest: New Tomb Raider DLC Drops 🚗",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791820800,
-    "formato": "short",
-    "estratto_script": "Imagine a racing game that just entered Year 4 and unlocked a Tomb Raider crossover DLC, p",
-    "stile": "DOMANDA_AL_PUBBLICO",
-    "gioco": "The Crew Motorfest",
-    "query_video": "the crew motorfest gameplay",
-    "fonte": "The Crew Motorfest Enters Year 4 With Tomb Raider DLC, Free Base Game Map Expansion, Switch 2 Release And More (Gamer Matters)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX0Fxa21lV1hpV29LOTZUUnExdm9jMi1faXlrbHRJV3p2TWMtWEpiaHo0NzVfSWw5OWpGY3JiblRvQzZaaURZSzl4QVNZVDRMNmIwQ2gzRmJDZnFZS25KY2RaN3lkOUNFZzZhTU9fZmxMQkZ5TlVlc29jQVhWYVQwdEpsWEdKNHZ3S283UHZxM3dobG1BN0NVXy05U01iOE9lZ2ZnNjBHR0trdnJUWllubHVLTXdoZWhJSnZicktBd285eWswcnkwYzQ3cmZxSDg?oc=5",
-    "video_id": "3o73KvoitIQ",
-    "voce": "Alex",
-    "veste": "ghiaccio"
-  },
-  {
     "timestamp": 1791811012,
     "data": "2026-10-12",
     "titolo": "Grand Theft Auto VI: Leaked clip raises doubts 🤔",
@@ -3971,5 +3953,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/D1ioM-9sJz8-MusH7SeMcmsd89JkIe09NegdETGIpk.mp4",
     "didascalia_tiktok": "Assassin's Creed Valhalla: quando arriverà la nuova 🗡\n\nScopri cosa dice Everyeye.it sulla nuova Partita+ di Assassin's Creed Valhalla. Sarà davvero il prossimo grande upgrade? Commenta la tua opinione!\n\nAltre notizie su davidedurazzi.it\n\n#assassinscreedvalhalla #easteregg #gamingita #perte"
+  },
+  {
+    "timestamp": 1797759153,
+    "data": "2026-12-20",
+    "titolo": "GTA 6: record speedrun a 21 ore 🚀",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1797793200,
+    "formato": "short",
+    "estratto_script": "21 ore per completare GTA 6. Un runner ha spezzato il record: 21 h 38 min, ben sotto le 24",
+    "stile": "MYTH_BUSTING_VIRAL",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 speedrun gameplay",
+    "fonte": "Speedrun di GTA 6 sotto le 24 ore: record in 21 ore e 38 (absolutegamer)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyRGxLUXR0Z2ttemVTY1JZcnA1ZENpRmFNMFZIOGdtajRoRkRGX1JZajlLYlV4OHpTZTYwSWF2ekVZMXoyUmNscC1ia0g5T09sV1M2eW9EY2x5SDlRd0doSUtMVF9qNUh3M2gwN0lR?oc=5",
+    "video_id": null
   }
 ]
