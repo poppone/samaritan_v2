@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": 1791789924,
-    "data": "2026-10-12",
-    "titolo": "Super Mario in Elden Ring: il mashup AI che spaventa 🎮",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791806400,
-    "formato": "short",
-    "estratto_script": "Un'icona dei platform invade un dark fantasy, creando un contrasto sorprendente. Ecco il m",
-    "stile": "VIRAL_HOOK_NEWS",
-    "gioco": "Super Mario in Elden Ring",
-    "query_video": "mario eldenc ring mashup gameplay",
-    "fonte": "Super Mario in Elden Ring e Spider-Man a Gotham City: i mashup AI preoccupano sviluppatori e modder? (Everyeye.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVg4SDdtR0RMb1pORFRmdE5uU3ltakpEbUhpMWNmTXU0SXNNMWRHZE5fR1JoTEdGNWgwLTY4UWd3T1NxNXN5MzRCVnNfNWFHUU1aVmFYYkowVDJxSm9DTVdmbjlUN3c0LUdZQjBDUTE2YlpjRlpfRXQ4LVo0aGdVMmdiNFRvMllneHh1Rjl6UHdoRVVHNmFjNkNJbXR6Um5wcjE0NjZLcDBmQ0RhSUx4T2NORlZVYVdCQkxEQkI2S1lzMEpFMkk4?oc=5",
-    "video_id": "BFXpAQy7zhc",
-    "voce": "Davide",
-    "veste": "notte"
-  },
-  {
     "timestamp": 1791803779,
     "data": "2026-10-12",
     "titolo": "The Crew Motorfest: New Tomb Raider DLC Drops 🚗",
@@ -3969,5 +3951,21 @@
     "veste": "arena",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/PalAvv-Be5I-NMJ7YdrOtIg35lk4p1IAWZBYGX7vVa.mp4",
     "didascalia_tiktok": "Zelda: il film che ti fa dimenticare il 2027 🎬\n\nIl Nintendo Direct del 22 dicembre porta le prime immagini del film di Zelda. È un evento che unisce videogiocatori e cinema. Ti piacerebbe vedere la tua avventura in pellicola?\n\nAltre notizie su davidedurazzi.it\n\n#thelegendofzelda #consigli #gamingita #perte"
+  },
+  {
+    "timestamp": 1797747576,
+    "data": "2026-12-20",
+    "titolo": "Assassin's Creed Valhalla: quando arriverà la nuova 🗡",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1797771600,
+    "formato": "short",
+    "estratto_script": "Assassin's Creed Valhalla: quando arriverà la nuova Partita+? Everyeye.it segnala che Ubis",
+    "stile": "EASTER_EGG_SECRET",
+    "gioco": "Assassins Creed Valhalla",
+    "query_video": "assassin's creed valhalla gameplay",
+    "fonte": "Assassin's Creed Valhalla, quando esce la Nuova Partita+? (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdUctdy1vZ1Y2a2pWdmZUOEhiMkVsRUJVQk1seUR2czZwY0dyS0hwcm1ZMThtSVRFZk8wMHF1alF1SzdOYXZ3cmFsRFYxc25CRl9iaXliX3J0OVVnQ0hZUWRjdzFpYWpuVlpTUWtEVktGNTZEZVpGWWNNR25rYVJJWEU5REk2Tkg2bjJZQlpYLU52ZzA?oc=5",
+    "video_id": null
   }
 ]
