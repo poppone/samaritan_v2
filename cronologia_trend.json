@@ -1,25 +1,5 @@
 [
   {
-    "timestamp": 1791888456,
-    "data": "2026-10-13",
-    "titolo": "Zelda: New Ocarina of Time remake footage blows 🎮",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791907200,
-    "formato": "short",
-    "estratto_script": "Nintendo just dropped a fresh look at the upcoming Zelda: Ocarina of Time remake in its pr",
-    "stile": "EASTER_EGG_SECRET",
-    "gioco": "The Legend of Zelda: Ocarina of Time",
-    "query_video": "zelda ocarina of time gameplay",
-    "fonte": "New Zelda: Ocarina of Time remake gameplay shown in Nintendo pre-order trailer (Notebookcheck)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbm52Njh2Rng3Y1I3RnZSVjliOUVlbmp6d3YxWGwxQVAzTWhWYVg0WjlDcmlJTFpubW1mbXVnN09NeDNoT3FoQ0w3VHN2cjVxUDdYWVBzaEI2eElDbExrTlNoWjFKVHNQMC1leWFGNWUtb2xnWXF0X1VqVFRCT1k1dGdEYzhUMXhOV25zYVl0N2hjdDRXLU1HOUNjeE5pZlltd2R5RzdKamN3ZldONVlUeF9uc2M0Mm1xSUV4UzhuQQ?oc=5",
-    "video_id": "k3zdwWHLFpg",
-    "voce": "Alex",
-    "veste": "notte",
-    "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/k3zdwWHLFpg-nD4EBRwEPPXVrqYcQR2NoqcszQlTsU.mp4",
-    "didascalia_tiktok": "Zelda: New Ocarina of Time remake footage blows 🎮\n\nNintendo revealed stunning new footage of the Ocarina of Time remake, showcasing Goron City in vivid detail.\n\n#thelegendofzeldaocarinaoftime #easteregg #gamingita #fyp"
-  },
-  {
     "timestamp": 1791895725,
     "data": "2026-10-13",
     "titolo": "Pokémon: Thief Caught on Camera 😱",
@@ -3978,5 +3958,21 @@
     "veste": "arena",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/3eHvTprjk_E-AB1WOOOIVgBBgXtikUVZkXv9uLFwI0.mp4",
     "didascalia_tiktok": "Elden Ring: la zona segreta che nessuno trova 😲\n\nUna zona segreta di Elden Ring che pochi hanno esplorato. Prova a trovare il boss e condividi la tua esperienza nei commenti.\n\nAltre notizie su davidedurazzi.it\n\n#eldenring #tierlist #gamingita #perte"
+  },
+  {
+    "timestamp": 1797935213,
+    "data": "2026-12-22",
+    "titolo": "GTA 6: licenza scade offline? ⏳",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1797966000,
+    "formato": "short",
+    "estratto_script": "Una PS5 che resta offline per troppo tempo può far comparire un messaggio di licenza scadu",
+    "stile": "EASTER_EGG_SECRET",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gta 6 gameplay",
+    "fonte": "GTA 6 su PS5 smette di funzionare se la console resta offline per troppo tempo? (HDblog.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMVRMRFA5SDJPVEY0ZTljZXZhZFVlR1VSSHJqeWhwMTh2dkVja1FTZThoMGk5N1JhR2w5dTY1anZwQnVYTEhfb1ZEOVdLV0RyYzFNd2pBa09QNnpJT2t2ZU55T29DRnVGanBjSnFtSnBrZnFMVzRrSm80X3h5eGdvQW9NQnY4WnlaMnRzYzF3R2RwTU0?oc=5",
+    "video_id": null
   }
 ]
