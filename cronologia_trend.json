@@ -1,25 +1,5 @@
 [
   {
-    "timestamp": 1791958243,
-    "data": "2026-10-14",
-    "titolo": "Super Mario: la storia nascosta nei musei 🎮",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1791979200,
-    "formato": "short",
-    "estratto_script": "Super Mario non è solo un gioco, è una leggenda che ora spunta tra le vecchie sale delle a",
-    "stile": "DOMANDA_AL_PUBBLICO",
-    "gioco": "Super Mario",
-    "query_video": "super mario museum gameplay",
-    "fonte": "Videogiochi in mostra, da Pong a Super Mario. Coin op e controller sono ora esposti a M9, Museo del '900 (StartupItalia)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTExNeUw1UFVMNk5fR1VYWGFpZmt5ZHVyekl4WHJsUmU1VzRKc2d0SW1seWh3a3dtYVBPZms4MDZrWE95aDRFNXo1Zl93RGdUbWh2ejc4WlJDR29SelVoUVZJRExUbk1DTVBwNkE3alVCd2hYZXpPM3hDWUFWVEFCQTZ2SkM3Q2ZEOENDVE5QQnJyc001N2VaYXJham5fdW9pVXF3OEhCTXNvMUFKeEVSQWRSY1Q0US1tUjV2YkhCWUpLM1BtUnNDeGlPS3Z5RkFZZlE?oc=5",
-    "video_id": "QTp1UuzZvkY",
-    "voce": "Brando VOx",
-    "veste": "pulito",
-    "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/QTp1UuzZvkY-XDRRoBCtpeuhg9wQbnXtjndv0fnF5t.mp4",
-    "didascalia_tiktok": "Super Mario: la storia nascosta nei musei 🎮\n\nScopri l'esposizione dei primi giochi, da Pong a Super Mario, al Museo del '900. Hai mai visitato un museo così? Lascia un commento!\n\n#supermario #gamingita #perte"
-  },
-  {
     "timestamp": 1791967905,
     "data": "2026-10-14",
     "titolo": "Pokémon: Razer unveils new gaming headsets 🐉",
@@ -3978,5 +3958,21 @@
     "veste": "fuoco",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/WxJbyL1iOZM-uMCwHlEoXwas4iJi2bK73wF8MIoPs2.mp4",
     "didascalia_tiktok": "Cyberpunk 2077: la sorpresa di gennaio? 🚀\n\nIl 2077 è in programma per gennaio 2027? Non c'è conferma ufficiale.\n\nAltre notizie su davidedurazzi.it\n\n#cyberpunk2077 #rumor #gamingita #perte"
+  },
+  {
+    "timestamp": 1798097343,
+    "data": "2026-12-24",
+    "titolo": "January: tutti i giochi in arrivo 🎮",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1798117200,
+    "formato": "short",
+    "estratto_script": "Gennaio 2027 si preannuncia ricco di novità per tutti gli appassionati di videogiochi. Su ",
+    "stile": "SEAMLESS_LOOP_FACTS",
+    "gioco": "January",
+    "query_video": "upcoming games january 2027 gameplay",
+    "fonte": "Tutti i nuovi videogiochi in uscita a gennaio 2027 su PS5, Xbox, PC, Switch 2 e Game Pass (Everyeye.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaVdlRHBaSVNWajlnbXJYMnJHdGU3NW9weVNZelRRbnBuOHY2U0QzTnVVN1RJSmcyUlpnRHpfM1U4U3NqTWxCaWlkYnFrYU9haHIzVENwa0d6S1VjZUJUczVXU2duMldIWm1QS3pDVk56YUxoOWIyVFc1ZFRqQWl4UVZrRl9vNlI1Zk5RNXg5U3ZTTE1SaEdoNzl0a2JESGdNMzh4RHphV3BTZw?oc=5",
+    "video_id": null
   }
 ]
