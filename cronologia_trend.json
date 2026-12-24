@@ -1,25 +1,5 @@
 [
   {
-    "timestamp": 1791967905,
-    "data": "2026-10-14",
-    "titolo": "Pokémon: Razer unveils new gaming headsets 🐉",
-    "lingua": "en",
-    "slot": "18:00",
-    "uscita": 1791993600,
-    "formato": "short",
-    "estratto_script": "Imagine a headset that brings the world of Pokémon straight to your desk. Razer just annou",
-    "stile": "DONT_DO_THIS",
-    "gioco": "Pokémon",
-    "query_video": "razer gaming headset review gameplay",
-    "fonte": "Razer Reveals New Pokémon Gaming Headsets Featuring Sylveon, Charizard, and Lucario (IGN)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHJGMmNsRUNleEh0bFRkZC1Lc1QzZTFvdFcycWppZ3RjZ0U2RUJjajJZUVpfbjdMV05ZNXNDSE9HRjg0VUxZTlQtNVRqUEpscHAyZFZRYlVEUmpjRkRCTlZwWWFyX0VnZGp2YW1tLVJMVUtVY25nVUNDZWI5ME9MVE5FbE5hcUt4MHRfNjJjRFg4X0UxbzBGMEZ2a3Zyam9pUHpkR2I3bGxxd0k?oc=5",
-    "video_id": "huHLCIJNlJM",
-    "voce": "Alex",
-    "veste": "arena",
-    "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/huHLCIJNlJM-8zwZIZn5BwJHtGXxSmfdzWDSMDDdd2.mp4",
-    "didascalia_tiktok": "Pokémon: Razer unveils new gaming headsets 🐉\n\nRazer drops three Pokémon‑inspired headsets that could change your audio game.\n\n#pokemon #consigli #gamingita #fyp"
-  },
-  {
     "timestamp": 1791973192,
     "data": "2026-10-14",
     "titolo": "Grand Theft Auto VI: PC release window revealed 🌟",
@@ -3978,5 +3958,21 @@
     "veste": "pulito",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/FwjtmU7lDko-7iu4I9KjGSbhMU7nqbpb7JmsfjDaKn.mp4",
     "didascalia_tiktok": "January: tutti i giochi in arrivo 🎮\n\nScopri i titoli più attesi per gennaio 2027 su tutte le piattaforme. Quale non vedi l'ora di giocare?\n\nAltre notizie su davidedurazzi.it\n\n#january #curiosita #gamingita #perte"
+  },
+  {
+    "timestamp": 1798108637,
+    "data": "2026-12-24",
+    "titolo": "GTA 6: test di gravidanza trasforma il gioco 🎮",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1798138800,
+    "formato": "short",
+    "estratto_script": "GTA 6 su un test di gravidanza, un'idea assurda. Il YouTuber Morph ha trasformato un Clear",
+    "stile": "VIRAL_HOOK_NEWS",
+    "gioco": "Grand Theft Auto VI",
+    "query_video": "gaming test strip gameplay",
+    "fonte": "GTA 6 gira sullo schermo di un test di gravidanza (sì, hai letto bene) (Tom's Hardware)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeWxzQVdZckVKZWU0RGxyX0RxRVBiNkdmOHBSOE5xdFBtV1VBZEFJVU4tRzB4Q2pOaFBrNUs4djA4T1lXOXNRR0ZjNWh6RHdNaUpoY3VyOUE4ZFc3N0JwZENTUEc5RGFUdV9yYkNSQ0xOV3A1VXNRUi1hRXBEMFhUTGZaQ3VyVHJzRGJzMEExSEZ0SVRONERpQ1pYQkp2UW80bHc?oc=5",
+    "video_id": null
   }
 ]
