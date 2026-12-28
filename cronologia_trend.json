@@ -1,25 +1,5 @@
 [
   {
-    "timestamp": 1792130069,
-    "data": "2026-10-16",
-    "titolo": "Survival Zelda‑like: sconto o mito? 🎮",
-    "lingua": "it",
-    "slot": "14:00",
-    "uscita": 1792152000,
-    "formato": "short",
-    "estratto_script": "Aspetta, hai davvero creduto che quel nuovo survival fosse un clone di Zelda? È solo un gi",
-    "stile": "MYTH_BUSTING_VIRAL",
-    "gioco": "Survival Zelda‑like",
-    "query_video": "zeldalike survival gameplay",
-    "fonte": "Questo nuovo survival ricorda Zelda ed è già in sconto su Instant-Gaming (Everyeye.it)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdVFGbExWajFtbXd5RTg2UDdRdmhWVzB2dVc1UFM5VDNVcG83cXJJc284MFZTN3pZZEhhV203Z0NsSmpGa3ZWNHNTckFoMW9kb2tSYzdJVWtwNmowSXduU2FrVnpmNzZ4dGpUTHRoZnBhbklXdThLVmc5dkJ3cV9kNUZvY0szUERMWWpZQTAzR1JKUQ?oc=5",
-    "video_id": "_KnBZGCDFRs",
-    "voce": "Romario",
-    "veste": "ghiaccio",
-    "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/_KnBZGCDFRs-Qo7K41gU9KM2GelEhBkX3XczEx6X2h.mp4",
-    "didascalia_tiktok": "Survival Zelda‑like: sconto o mito? 🎮\n\nScopri se il nuovo survival è davvero un clone di Zelda o solo ispirato. Hai già approfittato dello sconto?\n\n#survivalzeldalike #rumor #gamingita #perte"
-  },
-  {
     "timestamp": 1792138791,
     "data": "2026-10-16",
     "titolo": "Pokémon TCG Pocket: New Series Announcement 📜",
@@ -3978,5 +3958,21 @@
     "veste": "notte",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/uxPqIi4oP68-OtjywggVbUZ25sdOxnl14fb0shNRDM.mp4",
     "didascalia_tiktok": "Pokemon Colpi Danzanti: due carte esclusive 😲\n\nScopri le due carte esclusive della nuova espansione e perché tutti i collezionisti ne parlano. Quale carta vorresti avere nella tua collezione?\n\nAltre notizie su davidedurazzi.it\n\n#pokemoncolpidanzanti #rumor #gamingita #perte"
+  },
+  {
+    "timestamp": 1798445217,
+    "data": "2026-12-28",
+    "titolo": "GTA 6: prezzi alle stelle in Giappone 😱",
+    "lingua": "it",
+    "slot": "14:00",
+    "uscita": 1798462800,
+    "formato": "short",
+    "estratto_script": "Prezzi doppi per GTA 6 in Giappone? Il disco non serve, ma il cartuccio costa il doppio. U",
+    "stile": "EASTER_EGG_SECRET",
+    "gioco": "GTA 6",
+    "query_video": "gta 6 gameplay",
+    "fonte": "I prezzi di GTA 6 per PS5 salgono alle stelle in Giappone nonostante l’assenza del disco, e il codice nella confezione ha una scadenza (Notebookcheck.it)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSUNhWng1aE1ENlRmNkVZdnJwRzdTSHM0ZGVIM1BhZWZ0OVdPS25jZHI4QVdmbDRLSHZNTlJ4UU5Ra2NQWVc0LW5LQnp5WFQtdUZhd1JKNDhLSXNmYXdfNmxPSDgwdnJpanFJbERETDEzSjkzUGxPejQ0WlJZaEFNZEN1UEswbXdSelJnQ013bWVFM3JKMVk3UUpNYmd5WEhDQ1dMWE0zZ1g3TlVRbW5pQXVJZWN2WWx4cTEzU21keUdRT2pZb2xpbVFNWUlienNybU51NFdRX0ktUFY4b1FuSkx2WE8zVkVTU3huTGs0M01sQ1dFSG5GNmY0OTJnaWozeFVQNDl6VzM?oc=5",
+    "video_id": null
   }
 ]
