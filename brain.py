@@ -744,6 +744,26 @@ def _ore_da(data_rss, adesso=None):
     return max(0.0, (adesso - quando).total_seconds() / 3600)
 
 
+# Il 19 dicembre 2026 Google News ha risposto 503 a tutte le ricerche per
+# qualche minuto e lo Short di Motori e' saltato. Un errore del server o
+# una rete lenta si riprovano, un 4xx no.
+ATTESE_RIPROVA_RSS = (5, 15)
+
+
+def _scarica_rss(url):
+    """GET del feed, riprovato dopo un 5xx o un errore di rete."""
+    for attesa in ATTESE_RIPROVA_RSS + (None,):
+        try:
+            risposta = requests.get(url, timeout=8)
+            if getattr(risposta, "status_code", 200) < 500 or attesa is None:
+                risposta.raise_for_status()
+                return risposta
+        except (requests.ConnectionError, requests.Timeout):
+            if attesa is None:
+                raise
+        time.sleep(attesa)
+
+
 def _voci_rss(ricerca):
     """Le voci grezze di una ricerca su Google News: (titolo, fonte, link, ore).
 
@@ -752,8 +772,7 @@ def _voci_rss(ricerca):
     url = ("https://news.google.com/rss/search?q="
            + quote(ricerca)
            + "&" + _lingua()["rss"])
-    risposta = requests.get(url, timeout=8)
-    risposta.raise_for_status()
+    risposta = _scarica_rss(url)
     radice = ET.fromstring(risposta.content)
 
     voci = []
