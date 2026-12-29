@@ -1,25 +1,5 @@
 [
   {
-    "timestamp": 1792213741,
-    "data": "2026-10-17",
-    "titolo": "GTA 6: il trailer riaccende il dibattito grafico 🎮",
-    "lingua": "it",
-    "slot": "",
-    "uscita": null,
-    "formato": "short",
-    "estratto_script": "Il trailer di GTA 6 mostra una grafica che sembra retrocedere. Il video ha scatenato discu",
-    "stile": "SEAMLESS_LOOP_FACTS",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 trailer graphics gameplay",
-    "fonte": "GTA 6, il trailer riaccende i timori di un downgrade grafico (SpazioGames)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVNqWWt6X09lZS1KdkJUVGx5MDQ1dVZKVUxyRlZVRWRSZ2JBY1liRW01YklwM1ZjeEx2eGE2Z1NnWHo4TG5wYVJZcnhwc3Ytcmtxc3l5NktTZE4xam5la1BucGRETjMxUnRwQnJmT2U2cU9fUk9pYUZBeHdiZDJGbnRLNDJ1R3RVcW1vTzBWQlQtT2NTS2NmZE5LMA?oc=5",
-    "video_id": "dHlm4DuesZs",
-    "voce": "Brando VOx",
-    "veste": "arena",
-    "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/dHlm4DuesZs-dLFCW04Km99BCBNKWKa1FJUV30Ut6a.mp4",
-    "didascalia_tiktok": "GTA 6: il trailer riaccende il dibattito grafico 🎮\n\nIl trailer di GTA 6 riaccende il dibattito sulla grafica. È un downgrade reale o solo un filtro? Lascia la tua opinione nei commenti!\n\n#grandtheftautovi #curiosita #gamingita #perte"
-  },
-  {
     "timestamp": 1792215481,
     "data": "2026-10-17",
     "titolo": "Urban Food Festival: il glitch che rovina l'esperienza 🍔",
@@ -3978,5 +3958,21 @@
     "veste": "pulito",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/KQM0bxoKZzg-1mAqqOCVFaYX7kjRzgLNLcvY0EZ1BY.mp4",
     "didascalia_tiktok": "GTA 6: l’attore che definisce i giochi una perdita 🚫\n\nL’attore di GTA 6 sminuisce i videogiochi. Cosa ne pensi di questa opinione? Lascia il tuo commento!\n\nAltre notizie su davidedurazzi.it\n\n#gta6 #curiosita #gamingita #perte"
+  },
+  {
+    "timestamp": 1798543178,
+    "data": "2026-12-29",
+    "titolo": "Elden Ring: la spada segreta in 30s ⚔",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1798570800,
+    "formato": "short",
+    "estratto_script": "Rubare la spada leggendaria in 30 secondi? Vai nella zona di Stormveil, sconfiggi il boss ",
+    "stile": "TIER_LIST_LAMPO",
+    "gioco": "Elden Ring",
+    "query_video": "elden ring gameplay",
+    "fonte": "",
+    "fonte_url": "",
+    "video_id": null
   }
 ]
