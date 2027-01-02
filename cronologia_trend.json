@@ -1,25 +1,5 @@
 [
   {
-    "timestamp": 1792322123,
-    "data": "2026-10-18",
-    "titolo": "GTA 6: Pre‑orders are live – Grab yours now 🎮",
-    "lingua": "en",
-    "slot": "21:00",
-    "uscita": 1792350000,
-    "formato": "short",
-    "estratto_script": "Still waiting for GTA 6? The pre‑orders are now live, and you can grab yours for PS5 or Xb",
-    "stile": "SEAMLESS_LOOP_FACTS",
-    "gioco": "Grand Theft Auto VI",
-    "query_video": "gta 6 preorder gameplay",
-    "fonte": "'GTA 6' preorders are live: Where to buy for PS5 and Xbox (Mashable)",
-    "fonte_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BRDdDRHpXN1hlN0p4YnZWOXlGQ2F5TTN5NkJuQXJJdk43OUhTZTZ6MkFkdUZ0RXdEc3FMaEEtd2dLQklkbHFpSlRWaUZJcW1FOEdkWldpVm9qQ3ZiOExz?oc=5",
-    "video_id": "18SSGnHpniU",
-    "voce": "Alex",
-    "veste": "fuoco",
-    "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/18SSGnHpniU-6Bh21LEZFGoWLdLdlLQ6SnRebZkZLM.mp4",
-    "didascalia_tiktok": "GTA 6: Pre‑orders are live – Grab yours now 🎮\n\nPre‑orders for GTA 6 are now live on PS5 and Xbox. Secure your copy before the hype spikes.\n\n#grandtheftautovi #curiosita #gamingita #fyp"
-  },
-  {
     "timestamp": 1792390503,
     "data": "2026-10-19",
     "titolo": "PS5 Pro: la classifica lampo dei giochi PSSR 2.0 🎮",
@@ -3978,5 +3958,21 @@
     "veste": "ghiaccio",
     "video_file_url": "https://8ggiyctagekoppcx.public.blob.vercel-storage.com/samaritan/bm4jV3fWsJY-Me5g3VSZsfVSz35KXXjeUVPsgNf3pO.mp4",
     "didascalia_tiktok": "GTA 6: possibile annuncio al CES 2027? 🚀\n\nStrauss Zelnick potrebbe svelare GTA 6 su PC al CES 2027. Scopri se il grande annuncio è reale!\n\nAltre notizie su davidedurazzi.it\n\n#grandtheftautovi #curiosita #gamingita #perte"
+  },
+  {
+    "timestamp": 1798886041,
+    "data": "2027-01-02",
+    "titolo": "PS5: l'update 14.40 svela cosa? 🔥",
+    "lingua": "it",
+    "slot": "20:00",
+    "uscita": 1798916400,
+    "formato": "short",
+    "estratto_script": "Ehi gamer, è arrivato l'update 14.40 per la tua PS5, con nuove correzioni di sicurezza. Fi",
+    "stile": "DOMANDA_AL_PUBBLICO",
+    "gioco": "",
+    "query_video": "ps5 update 14.40 footage gameplay",
+    "fonte": "PS5, esce l'aggiornamento 14.40 con nuove correzioni di sicurezza (Pasquale Pillitteri)",
+    "fonte_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5STTVPU1Z4RXdESjVtV1U1dWk0NUwzeFNnQkd0bndkXzlHc0N2OF9PM0tsMjRiZ1NLeXdicDAwMl9UQWFSclRCbTNzMC1QOEx2T2RlcE8xV2dUa1V0SGdVelBaOHBKMlRiOS0tamNIclhYdw?oc=5",
+    "video_id": null
   }
 ]
